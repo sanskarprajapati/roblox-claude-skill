@@ -1,0 +1,4 @@
+busbody = box(22, 6.4, 6, at=(0, 0, 4.2)) | bevel(top_rim, 0.6) | mat("busyellow", color=(0.99, 0.78, 0.10), roughness=0.45)
+buswin = box(16, 6.6, 1.8, at=(-1.5, 0, 5.4)) | mat("carglass", color=(0.15, 0.22, 0.30), roughness=0.05, metallic=0.3)
+busstripe = box(22.2, 6.6, 0.4, at=(0, 0, 3.6)) | mat("busblack", color=(0.08, 0.08, 0.08))
+buswheels = cyl(1.3, 0.8, segs=24, axis=y, at=[(-7, 3, 1.3), (7, 3, 1.3), (-7, -3, 1.3), (7, -3, 1.3)]) | mat("tire", color=(0.08, 0.08, 0.08), roughness=0.9)

@@ -1,0 +1,2 @@
+pillow = box(2.4, 1.6, 0.6, at=(0, 0, 0.3)) | subsurf(2) | mat("pillow", color=(0.96, 0.96, 1.0), roughness=0.9)
+pillowstripe = box(2.2, 0.12, 0.42, at=(0, 0, 0.32)) | subsurf(1) | mat("pillowblue", color=(0.55, 0.7, 0.95), roughness=0.9)

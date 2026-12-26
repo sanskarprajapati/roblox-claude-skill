@@ -1,0 +1,210 @@
+[
+ {
+  "n": 1,
+  "f0": 0,
+  "f1": 47,
+  "t0": 0.0,
+  "t1": 1.567,
+  "words": [
+   0,
+   5
+  ],
+  "text": "In this town, every secret",
+  "see": "Wide establishing push: neighbours walking the street under balloons; rule sign.",
+  "cam": "push",
+  "size": 14,
+  "flash": false
+ },
+ {
+  "n": 2,
+  "f0": 47,
+  "f1": 82,
+  "t0": 1.567,
+  "t1": 2.733,
+  "words": [
+   5,
+   8
+  ],
+  "text": "becomes a balloon.",
+  "see": "Flash cut. A balloon inflates out of dad's head.",
+  "cam": "push",
+  "size": 22,
+  "flash": true
+ },
+ {
+  "n": 3,
+  "f0": 82,
+  "f1": 140,
+  "t0": 2.733,
+  "t1": 4.667,
+  "words": [
+   8,
+   14
+  ],
+  "text": "It floats right over your head.",
+  "see": "Pull out: a whole street of balloons.",
+  "cam": "pull",
+  "size": 35,
+  "flash": false
+ },
+ {
+  "n": 4,
+  "f0": 140,
+  "f1": 181,
+  "t0": 4.667,
+  "t1": 6.033,
+  "words": [
+   14,
+   19
+  ],
+  "text": "Leo has a small one.",
+  "see": "Leo, smug, one small balloon.",
+  "cam": "push",
+  "size": 20,
+  "flash": false
+ },
+ {
+  "n": 5,
+  "f0": 181,
+  "f1": 227,
+  "t0": 6.033,
+  "t1": 7.567,
+  "words": [
+   19,
+   24
+  ],
+  "text": "He ate the last cookie.",
+  "see": "Low angle: Leo and the cookie.",
+  "cam": "push",
+  "size": 22,
+  "flash": false
+ },
+ {
+  "n": 6,
+  "f0": 227,
+  "f1": 253,
+  "t0": 7.567,
+  "t1": 8.433,
+  "words": [
+   24,
+   27
+  ],
+  "text": "Mia has three,",
+  "see": "Low angle up at Mia holding three balloons.",
+  "cam": "crane",
+  "size": "up",
+  "flash": false
+ },
+ {
+  "n": 7,
+  "f0": 253,
+  "f1": 296,
+  "t0": 8.433,
+  "t1": 9.867,
+  "words": [
+   27,
+   32
+  ],
+  "text": "and she won't say why.",
+  "see": "Mia, arms crossed, not telling.",
+  "cam": "push",
+  "size": 24,
+  "flash": false
+ },
+ {
+  "n": 8,
+  "f0": 296,
+  "f1": 331,
+  "t0": 9.867,
+  "t1": 11.033,
+  "words": [
+   32,
+   36
+  ],
+  "text": "Then grandma walks in",
+  "see": "Flash cut. Grandma strolls in, nothing over her head.",
+  "cam": "push",
+  "size": 18,
+  "flash": true
+ },
+ {
+  "n": 9,
+  "f0": 331,
+  "f1": 364,
+  "t0": 11.033,
+  "t1": 12.133,
+  "words": [
+   36,
+   39
+  ],
+  "text": "with no balloon.",
+  "see": "Close on grandma; sign says zero.",
+  "cam": "push",
+  "size": 20,
+  "flash": false
+ },
+ {
+  "n": 10,
+  "f0": 364,
+  "f1": 405,
+  "t0": 12.133,
+  "t1": 13.5,
+  "words": [
+   39,
+   43
+  ],
+  "text": "The whole town claps.",
+  "see": "Crowd clapping, confetti.",
+  "cam": "whip",
+  "size": 30,
+  "flash": false
+ },
+ {
+  "n": 11,
+  "f0": 405,
+  "f1": 452,
+  "t0": 13.5,
+  "t1": 15.067,
+  "words": [
+   43,
+   48
+  ],
+  "text": "Until the sky goes dark.",
+  "see": "Low angle: evening light, everyone looks up.",
+  "cam": "pull",
+  "size": 22,
+  "flash": false
+ },
+ {
+  "n": 12,
+  "f0": 452,
+  "f1": 483,
+  "t0": 15.067,
+  "t1": 16.1,
+  "words": [
+   48,
+   51
+  ],
+  "text": "Grandma's balloon is",
+  "see": "A huge balloon rises behind the town.",
+  "cam": "pull",
+  "size": 30,
+  "flash": false
+ },
+ {
+  "n": 13,
+  "f0": 483,
+  "f1": 527,
+  "t0": 16.1,
+  "t1": 17.567,
+  "words": [
+   51,
+   55
+  ],
+  "text": "bigger than the town.",
+  "see": "Scale gag: town tiny under the balloon.",
+  "cam": "pull",
+  "size": 40,
+  "flash": true
+ }
+]

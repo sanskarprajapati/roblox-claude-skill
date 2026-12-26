@@ -1,0 +1,6 @@
+# small one-floor stone cottage, footprint 12 x 10 centred at origin, door faces -y, top ~13.
+cwall = box(12, 10, 7, at=(0, 0, 3.5)) | mat("cstone", color=(0.74, 0.70, 0.62), roughness=0.95)
+croof = extrude2d([(-7.2, 0), (7.2, 0), (0, 6)], -6.2, 6.2) | rot(90, 0, 0) | move(0, 0, 7) | mat("thatch", color=(0.78, 0.62, 0.32), roughness=0.95)
+cdoor = box(2.4, 0.5, 4, at=(-2.5, -5.1, 2)) | mat("doorwood", color=(0.40, 0.25, 0.14), roughness=0.8)
+cwin = box(2.2, 0.5, 2.2, at=(2.8, -5.1, 4)) | mat("window", color=(0.95, 0.80, 0.45), roughness=0.4, emissive=(0.35, 0.25, 0.1))
+cchim = box(1.6, 1.6, 5, at=(-3.5, 2, 11)) | mat("brick", color=(0.55, 0.30, 0.22), roughness=0.9)

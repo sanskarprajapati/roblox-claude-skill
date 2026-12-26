@@ -1,0 +1,7 @@
+# wooden baseball bat ~3.2 long; origin = grip centre, barrel along +z (three +y). ctx.hold(a, "bat", "Right Arm", [-PI/2,0,0])
+handle = cyl(0.11, 1.2, segs=16, at=(0, 0, 0.2)) | mat("wood", color=(0.78, 0.58, 0.34), roughness=0.55)
+taper = cone(0.11, 0.24, 0.9) | move(0, 0, 1.2) | mat("wood", color=(0.78, 0.58, 0.34), roughness=0.55)
+barrel = cyl(0.24, 1.0, segs=16, at=(0, 0, 2.15)) | mat("wood", color=(0.78, 0.58, 0.34), roughness=0.55)
+cap = sphere(0.24, at=(0, 0, 2.65)) | mat("wood", color=(0.78, 0.58, 0.34), roughness=0.55)
+knob = cyl(0.17, 0.12, segs=16, at=(0, 0, -0.42)) | mat("tape", color=(0.12, 0.12, 0.12), roughness=0.7)
+tape = cyl(0.125, 0.6, segs=16, at=(0, 0, -0.05)) | mat("tape", color=(0.12, 0.12, 0.12), roughness=0.7)

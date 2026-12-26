@@ -1,0 +1,1430 @@
+{
+  "blimp": {
+    "title": "Blimp",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://static.poly.pizza/243486f9-4ae5-4241-868c-a559a57ad4ef.glb"
+  },
+  "vacuum_upright": {
+    "title": "Vacuum",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://static.poly.pizza/65aaa8da-e7c4-48b8-95a9-9c4890e80c68.glb"
+  },
+  "glass_jar": {
+    "title": "Glass Jar",
+    "author": "Jarlan Perez",
+    "license": "CC-BY 3.0",
+    "url": "https://static.poly.pizza/a84a089e-b363-4a1d-b17b-55d3b24af7dd.glb"
+  },
+  "sandwich": {
+    "title": "Sandwich",
+    "author": "Kenney",
+    "license": "CC0 1.0",
+    "url": "https://static.poly.pizza/70a85fca-8309-4bf7-a7a3-25382a71664f.glb"
+  },
+  "loaf": {
+    "title": "Loaf Round",
+    "author": "Kenney",
+    "license": "CC0 1.0",
+    "url": "https://static.poly.pizza/a2634b8a-edcd-406e-8bbd-799b85ff1cf5.glb"
+  },
+  "bush": {
+    "title": "Bush",
+    "author": "Quaternius",
+    "license": "CC0 1.0",
+    "url": "https://static.poly.pizza/6bbb833e-26cb-4bf9-ae67-a31b98e30bd9.glb"
+  },
+  "clock": {
+    "title": "Analog clock",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://static.poly.pizza/83ac02a5-b467-464a-b874-17317b9e5dac.glb"
+  },
+  "bank": {
+    "title": "Bank",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://static.poly.pizza/aa6ca1c6-acc9-4f74-a95c-017fc8782afb.glb"
+  },
+  "fence_post": {
+    "title": "Fence",
+    "author": "Quaternius",
+    "license": "CC0 1.0",
+    "url": "https://static.poly.pizza/e53463b2-c5e8-4734-bc36-9ea8581ab148.glb"
+  },
+  "laser_emitter": {
+    "title": "Laser",
+    "author": "Pichuliru",
+    "license": "CC0 1.0",
+    "url": "https://static.poly.pizza/288e16a3-63f9-496b-a274-3262dbac951f.glb"
+  },
+  "chainlink_fence": {
+    "title": "Fence",
+    "author": "J-Toastie",
+    "license": "CC-BY 3.0",
+    "url": "https://static.poly.pizza/fcd62367-a4a4-4d7e-90a4-36d54a257f94.glb"
+  },
+  "mailbox": {
+    "title": "Mailbox",
+    "author": "J-Toastie",
+    "license": "CC-BY 3.0",
+    "url": "https://static.poly.pizza/7db0c536-58b1-408d-9365-31193439b990.glb"
+  },
+  "rope_coil": {
+    "title": "Rope",
+    "author": "J-Toastie",
+    "license": "CC-BY 3.0",
+    "url": "https://static.poly.pizza/79c58249-2b9e-41ca-89f5-b7ff4e7a58c5.glb"
+  },
+  "propane_tank": {
+    "title": "Propane Tank",
+    "author": "Quaternius",
+    "license": "CC0 1.0",
+    "url": "https://static.poly.pizza/d694382c-fd11-4ed0-a300-e5e7891a842b.glb"
+  },
+  "fire": {
+    "title": "Fire",
+    "author": "Jakob Hippe",
+    "license": "CC-BY 3.0",
+    "url": "https://static.poly.pizza/30ec72d8-7d3b-4e99-a5d8-8e5234e5cdab.glb"
+  },
+  "computer_screen": {
+    "title": "Computer Screen",
+    "author": "Kenney",
+    "license": "CC0 1.0",
+    "url": "https://static.poly.pizza/2af0158d-c560-4b1a-92e3-b50a51149b16.glb"
+  },
+  "lightning_bolt": {
+    "title": "Lightning Bolt",
+    "author": "Jarlan Perez",
+    "license": "CC-BY 3.0",
+    "url": "https://static.poly.pizza/bbbf8684-0f12-4a37-af39-6c78d9d89178.glb"
+  },
+  "house_kenney_a": {
+    "title": "Two story house",
+    "author": "Kenney",
+    "license": "CC0 1.0",
+    "url": "https://static.poly.pizza/fd2e4c0d-5d70-4d75-80fa-559e9d6d5d2c.glb"
+  },
+  "house_kenney_b": {
+    "title": "Two story house",
+    "author": "Kenney",
+    "license": "CC0 1.0",
+    "url": "https://static.poly.pizza/df9a3342-a048-4ba7-8d35-e308209b7172.glb"
+  },
+  "house_kenney_c": {
+    "title": "Two story house",
+    "author": "Kenney",
+    "license": "CC0 1.0",
+    "url": "https://static.poly.pizza/2fabc227-a674-4e19-848f-259d8523678b.glb"
+  },
+  "house_redroof": {
+    "title": "House",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://static.poly.pizza/f9f95a03-c9c4-4e3e-bae1-65c490796fe1.glb"
+  },
+  "house_tan": {
+    "title": "House",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://static.poly.pizza/bd8c9cad-072d-46bc-998f-1d31c3d85ce2.glb"
+  },
+  "car_wagon": {
+    "title": "Car",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://static.poly.pizza/0455317d-26c3-40cd-8a7d-de547ffdb9df.glb"
+  },
+  "tree_round": {
+    "title": "Tree",
+    "author": "Quaternius",
+    "license": "CC0 1.0",
+    "url": "https://static.poly.pizza/24cf9df9-435f-408e-971b-640d670ce973.glb"
+  },
+  "tree_tall": {
+    "title": "Tree",
+    "author": "Quaternius",
+    "license": "CC0 1.0",
+    "url": "https://static.poly.pizza/2c5938cb-4005-4958-829b-e191be39b3b9.glb"
+  },
+  "tree_branchy": {
+    "title": "Tree",
+    "author": "Quaternius",
+    "license": "CC0 1.0",
+    "url": "https://static.poly.pizza/7f84a768-ac30-48d4-9c5d-f760492e7867.glb"
+  },
+  "zombie_blocky": {
+    "title": "Zombie",
+    "author": "Quaternius",
+    "license": "CC0 1.0",
+    "url": "https://poly.pizza/m/JoBvxIUpZP"
+  },
+  "zombie_green": {
+    "title": "Zombie",
+    "author": "Quaternius",
+    "license": "CC0 1.0",
+    "url": "https://poly.pizza/m/VlXjG0N8Eg"
+  },
+  "zombie_blue": {
+    "title": "Zombie",
+    "author": "Quaternius",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/22K0aSZkHV"
+  },
+  "store_flat": {
+    "title": "Store",
+    "author": "Mrhadley",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/yzNqr0VvSP"
+  },
+  "shelf_large": {
+    "title": "Shelf Large",
+    "author": "Quaternius",
+    "license": "CC0 1.0",
+    "url": "https://poly.pizza/m/3FmjkLClVE"
+  },
+  "shelf_tall": {
+    "title": "Shelf Tall",
+    "author": "Quaternius",
+    "license": "CC0 1.0",
+    "url": "https://poly.pizza/m/TDgvIuorcX"
+  },
+  "shopping_cart": {
+    "title": "Shopping cart",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/4lhRcMbl1pw"
+  },
+  "cash_register": {
+    "title": "Cash register",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/crXBxFOkCIp"
+  },
+  "pos_machine": {
+    "title": "POS Machine",
+    "author": "J-Toastie",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/ju1CrAV1UY"
+  },
+  "freezer": {
+    "title": "Supermarket Freezer",
+    "author": "Dave Edwards",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/94OfwJ1WL5t"
+  },
+  "elevator": {
+    "title": "Elevator",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/aZ7y77mq_u6"
+  },
+  "donut": {
+    "title": "Donut Sprinkles",
+    "author": "Kenney",
+    "license": "CC0 1.0",
+    "url": "https://poly.pizza/m/RnPNAFyKtY"
+  },
+  "pigeon": {
+    "title": "Pigeon",
+    "author": "Quaternius",
+    "license": "CC0 1.0",
+    "url": "https://poly.pizza/m/9NGlBTpDEr"
+  },
+  "battery": {
+    "title": "Battery",
+    "author": "Quaternius",
+    "license": "CC0 1.0",
+    "url": "https://poly.pizza/m/MYa3uWdwPU"
+  },
+  "water_bottle": {
+    "title": "Water Bottle",
+    "author": "Quaternius",
+    "license": "CC0 1.0",
+    "url": "https://poly.pizza/m/KpxDpidn1Z"
+  },
+  "candy_bar": {
+    "title": "Candy Bar Wrapper",
+    "author": "Kenney",
+    "license": "CC0 1.0",
+    "url": "https://poly.pizza/m/ZeJW3KyeTH"
+  },
+  "chocolate_bar": {
+    "title": "Chocolate Bar",
+    "author": "Quaternius",
+    "license": "CC0 1.0",
+    "url": "https://poly.pizza/m/vJsJ1EIiOO"
+  },
+  "notebook": {
+    "title": "Notebook",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/aXVPyk0zekf"
+  },
+  "phone_q": {
+    "title": "Phone",
+    "author": "Quaternius",
+    "license": "CC0 1.0",
+    "url": "https://poly.pizza/m/k2kgBepoMU"
+  },
+  "stairs_kenney": {
+    "title": "Stairs",
+    "author": "Kenney",
+    "license": "CC0 1.0",
+    "url": "https://poly.pizza/m/lZFtRSTeKR"
+  },
+  "stairs_q": {
+    "title": "Stairs",
+    "author": "Quaternius",
+    "license": "CC0 1.0",
+    "url": "https://poly.pizza/m/Rh9shsu2hx"
+  },
+  "soda_can": {
+    "title": "Soda Can",
+    "author": "Kenney",
+    "license": "CC0 1.0",
+    "url": "https://poly.pizza/m/KOLcdOATw6"
+  },
+  "carton": {
+    "title": "Carton",
+    "author": "Kenney",
+    "license": "CC0 1.0",
+    "url": "https://poly.pizza/m/T2QjC2ZQya"
+  },
+  "cardboard_boxes": {
+    "title": "Cardboard Boxes",
+    "author": "Quaternius",
+    "license": "CC0 1.0",
+    "url": "https://poly.pizza/m/V9KbWC8Vd6"
+  },
+  "trashcan": {
+    "title": "Trashcan Large",
+    "author": "Quaternius",
+    "license": "CC0 1.0",
+    "url": "https://poly.pizza/m/eYNKnGlhon"
+  },
+  "streetlight": {
+    "title": "Street Light",
+    "author": "Quaternius",
+    "license": "CC0 1.0",
+    "url": "https://poly.pizza/m/nFwrlcLvM5"
+  },
+  "car_q": {
+    "title": "Car",
+    "author": "Quaternius",
+    "license": "CC0 1.0",
+    "url": "https://poly.pizza/m/Cz6yDaUcM9"
+  },
+  "suv_q": {
+    "title": "SUV",
+    "author": "Quaternius",
+    "license": "CC0 1.0",
+    "url": "https://poly.pizza/m/xsMtZhBkxL"
+  },
+  "crayons": {
+    "title": "Crayons",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/6OwmHI56znP"
+  },
+  "tin_can": {
+    "title": "tin can",
+    "author": "bobbeh",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/onPuYPx0q7"
+  },
+  "aircon": {
+    "title": "Air Conditioner",
+    "author": "Quaternius",
+    "license": "CC0 1.0",
+    "url": "https://poly.pizza/m/amFuyE3IF6"
+  },
+  "counter_straight": {
+    "title": "Counter Straight",
+    "author": "Quaternius",
+    "license": "CC0 1.0",
+    "url": "https://poly.pizza/m/zpURbFzEbv"
+  },
+  "door_double": {
+    "title": "Door Double",
+    "author": "Quaternius",
+    "license": "CC0 1.0",
+    "url": "https://poly.pizza/m/blrNJIEdns"
+  },
+  "door_q": {
+    "title": "Door",
+    "author": "Quaternius",
+    "license": "CC0 1.0",
+    "url": "https://poly.pizza/m/a948jjnuaL"
+  },
+  "traffic_barrier": {
+    "title": "Traffic Barrier",
+    "author": "Quaternius",
+    "license": "CC0 1.0",
+    "url": "https://poly.pizza/m/cM3aJPU9NS"
+  },
+  "first_aid": {
+    "title": "First Aid Kit",
+    "author": "Quaternius",
+    "license": "CC0 1.0",
+    "url": "https://poly.pizza/m/wP00rePSRD"
+  },
+  "bus_google": {
+    "title": "Bus",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/4CPpvEmrMoF"
+  },
+  "bus_google2": {
+    "title": "Bus",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/9Rj7a89ypPQ"
+  },
+  "schoolbus_google": {
+    "title": "Schoolbus",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/8xacyNqdJ3t"
+  },
+  "bus_stop_sign": {
+    "title": "Bus stop sign",
+    "author": "dook",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/ECdbKwxoLa"
+  },
+  "cake_birthday": {
+    "title": "Cake Birthday",
+    "author": "Kenney",
+    "license": "CC0 1.0",
+    "url": "https://poly.pizza/m/38GEFBlOXw"
+  },
+  "snail": {
+    "title": "Snail",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/aZ_cT-AIu2y"
+  },
+  "drum_marching": {
+    "title": "Drum",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/c3RNKJflc4O"
+  },
+  "drum_j": {
+    "title": "Drum",
+    "author": "jeremy",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/5Wp2emwd7xw"
+  },
+  "trumpet": {
+    "title": "Trumpet",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/dKjB2Gm4-rj"
+  },
+  "theatre_seat": {
+    "title": "Theatre Seat",
+    "author": "Cormac White",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/b0nT_HhiCM4"
+  },
+  "projector_screen": {
+    "title": "projector screen",
+    "author": "Jonathan Granskog",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/dtfi0MpW8a5"
+  },
+  "stadium_seats": {
+    "title": "Stadium Seats",
+    "author": "Zsky",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/3eKUbGjEPv"
+  },
+  "sports_stands": {
+    "title": "Low Poly Sports Stands",
+    "author": "Cole Brenner",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/26j2bQ3zuUL"
+  },
+  "toilet_kenney": {
+    "title": "Toilet",
+    "author": "Kenney",
+    "license": "CC0 1.0",
+    "url": "https://poly.pizza/m/QsQdZcnTsI"
+  },
+  "cookie_kenney": {
+    "title": "Cookie",
+    "author": "Kenney",
+    "license": "CC0 1.0",
+    "url": "https://poly.pizza/m/9C0J38dV3i"
+  },
+  "ladder_q": {
+    "title": "Ladder",
+    "author": "Quaternius",
+    "license": "CC0 1.0",
+    "url": "https://poly.pizza/m/h2xOIRr1OP"
+  },
+  "cloud_q": {
+    "title": "Cloud",
+    "author": "Quaternius",
+    "license": "CC0 1.0",
+    "url": "https://poly.pizza/m/KdFNOVn1Gf"
+  },
+  "cloud_q2": {
+    "title": "Cloud",
+    "author": "Quaternius",
+    "license": "CC0 1.0",
+    "url": "https://poly.pizza/m/F6DzCxDz6I"
+  },
+  "generator_k": {
+    "title": "Generator",
+    "author": "KolosStudios",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/K58RQ63qR5"
+  },
+  "generator_large": {
+    "title": "Large Electric Generator",
+    "author": "miro_art_studio",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/ZPlQHwiqTp"
+  },
+  "hut_q": {
+    "title": "Hut",
+    "author": "Quaternius",
+    "license": "CC0 1.0",
+    "url": "https://poly.pizza/m/4MJWbyd6vw"
+  },
+  "shack_q": {
+    "title": "Shack",
+    "author": "Quaternius",
+    "license": "CC0 1.0",
+    "url": "https://poly.pizza/m/dlMcSexDWI"
+  },
+  "shack_q2": {
+    "title": "Shack",
+    "author": "Quaternius",
+    "license": "CC0 1.0",
+    "url": "https://poly.pizza/m/HuzLJcbUd2"
+  },
+  "plug": {
+    "title": "Appliance plug",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/fzuE9mR4WR6"
+  },
+  "sneaker": {
+    "title": "Sneakers",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/2cAXk_gG3Eh"
+  },
+  "dock_long": {
+    "title": "Dock Long",
+    "author": "Quaternius",
+    "license": "CC0 1.0",
+    "url": "https://poly.pizza/m/bN9Oz3niNm"
+  },
+  "popcorn": {
+    "title": "Box of popcorn",
+    "author": "Andrew McHugh",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/3wfnERy7Ylh"
+  },
+  "rock_large": {
+    "title": "Rock Large",
+    "author": "Quaternius",
+    "license": "CC0 1.0",
+    "url": "https://poly.pizza/m/54jZKTAt5p"
+  },
+  "soccer_goal": {
+    "title": "Soccer goal",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://poly.pizza/m/7t4hmicGHV4"
+  },
+  "balloon_a": {
+    "title": "Hot air balloon",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://static.poly.pizza/776312e5-40ed-40bf-9d26-5fe5ee4e5ce8.glb"
+  },
+  "balloon_c": {
+    "title": "Hot air balloon",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://static.poly.pizza/c7126f8a-d19d-482c-be65-88e8a3774431.glb"
+  },
+  "balloon_d": {
+    "title": "Hot air balloon",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://static.poly.pizza/38de374a-d266-49c6-bd8a-66dbe12544d7.glb"
+  },
+  "balloon_e": {
+    "title": "Hot Air Balloon",
+    "author": "jeremy",
+    "license": "CC-BY 3.0",
+    "url": "https://static.poly.pizza/5c5de976-dedb-4bd5-a5e6-0d1138cd7d3c.glb"
+  },
+  "barn_ct": {
+    "title": "Barn",
+    "author": "CreativeTrio",
+    "license": "CC0 1.0",
+    "url": "https://static.poly.pizza/b2245822-7a02-47b1-be8b-5d47a2403f99.glb"
+  },
+  "barn_open_q": {
+    "title": "Open Barn",
+    "author": "Quaternius",
+    "license": "CC0 1.0",
+    "url": "https://static.poly.pizza/42b1eade-d1dc-43c8-9769-cfc5ded6c3e6.glb"
+  },
+  "beach_cabana": {
+    "title": "Beach cabana scene",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://static.poly.pizza/b6c7bb90-3d15-4339-ad9e-f079ad8df299.glb"
+  },
+  "bed_ct": {
+    "title": "Bed",
+    "author": "CreativeTrio",
+    "license": "CC0 1.0",
+    "url": "https://static.poly.pizza/44976488-9b2d-4ffb-b07d-b64c2768a1bc.glb"
+  },
+  "bench_q": {
+    "title": "Bench",
+    "author": "Quaternius",
+    "license": "CC0 1.0",
+    "url": "https://static.poly.pizza/1361c268-20f7-4e73-a931-ce434c6b503e.glb"
+  },
+  "cat_pg": {
+    "title": "Cat",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://static.poly.pizza/5d32eb38-9546-4ce4-aa77-bcef9328ee61.glb"
+  },
+  "cat_tubbs": {
+    "title": "Tubbs the cat",
+    "author": "Nikki Morin",
+    "license": "CC-BY 3.0",
+    "url": "https://static.poly.pizza/aeb434f9-300e-4553-9bb5-03c92929f7b7.glb"
+  },
+  "cereal_bowl": {
+    "title": "Bowl of cereal",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://static.poly.pizza/6211a2d3-cb5d-4ced-b6cb-dbe164f2b4a1.glb"
+  },
+  "door_metal": {
+    "title": "Metal Door",
+    "author": "dook",
+    "license": "CC-BY 3.0",
+    "url": "https://static.poly.pizza/44e4f447-5ba2-4ab9-ab5d-33d3b3c1f5de.glb"
+  },
+  "garage_ra": {
+    "title": "Garage + Workshop",
+    "author": "Richard A",
+    "license": "CC-BY 3.0",
+    "url": "https://static.poly.pizza/b9a9b47f-628a-4c1b-9a3a-2c79ed40621b.glb"
+  },
+  "helmet_ctl": {
+    "title": "Helmet",
+    "author": "CreativeTechLab",
+    "license": "CC-BY 3.0",
+    "url": "https://static.poly.pizza/2e4ff75d-264b-4527-ac18-c9cb939e4e89.glb"
+  },
+  "house_driveway": {
+    "title": "House with driveway",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://static.poly.pizza/908c7443-5ea4-4867-abdc-752e20c7f11e.glb"
+  },
+  "key_q": {
+    "title": "Key",
+    "author": "Quaternius",
+    "license": "CC0 1.0",
+    "url": "https://static.poly.pizza/19808918-338e-462a-8c9e-f203ce81b3c3.glb"
+  },
+  "letter_il": {
+    "title": "Letter",
+    "author": "Isa Lousberg",
+    "license": "CC0 1.0",
+    "url": "https://static.poly.pizza/1b35e235-8304-4a2b-8261-8da3b7d5914d.glb"
+  },
+  "matchbox_q": {
+    "title": "Matchbox",
+    "author": "Quaternius",
+    "license": "CC0 1.0",
+    "url": "https://static.poly.pizza/5bffb6b9-2a06-408b-8aba-dbc790925480.glb"
+  },
+  "padlock_q": {
+    "title": "Padlock",
+    "author": "Quaternius",
+    "license": "CC0 1.0",
+    "url": "https://static.poly.pizza/492d2859-724c-42a4-86a2-5502214de10c.glb"
+  },
+  "scissors_mb": {
+    "title": "Scissors",
+    "author": "MilkAndBanana",
+    "license": "CC0 1.0",
+    "url": "https://static.poly.pizza/085ff50b-c5f8-4c44-bb96-a70c5ba83208.glb"
+  },
+  "shed_cabin": {
+    "title": "Cabin Shed",
+    "author": "CreativeTrio",
+    "license": "CC0 1.0",
+    "url": "https://static.poly.pizza/9f69cf1b-e9f0-495a-9f68-0dab4bffd6d2.glb"
+  },
+  "shed_q": {
+    "title": "Storage Shed",
+    "author": "Quaternius",
+    "license": "CC0 1.0",
+    "url": "https://static.poly.pizza/5f6fd867-1979-4bd1-a2f9-99627cf86ac3.glb"
+  },
+  "shed_q2": {
+    "title": "Storage shed",
+    "author": "Quaternius",
+    "license": "CC0 1.0",
+    "url": "https://static.poly.pizza/b31de303-72fb-4475-bac3-13802ac052c7.glb"
+  },
+  "spoon_q": {
+    "title": "Spoon",
+    "author": "Quaternius",
+    "license": "CC0 1.0",
+    "url": "https://static.poly.pizza/084b267e-0bb1-4c4c-aa41-d1ef694fa71d.glb"
+  },
+  "stake_jt": {
+    "title": "Wooden Spike",
+    "author": "J-Toastie",
+    "license": "CC-BY 3.0",
+    "url": "https://static.poly.pizza/f051a810-7b81-42f7-ae88-4fc0768922bf.glb"
+  },
+  "stethoscope": {
+    "title": "Stethoscope",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://static.poly.pizza/4a51238f-1af4-4eb2-80e9-2fc91076ad0e.glb"
+  },
+  "surfboard": {
+    "title": "Surfboard",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://static.poly.pizza/15eb2c4f-a5c2-49ba-9845-01817b2bf997.glb"
+  },
+  "toolbox_j": {
+    "title": "Toolbox",
+    "author": "jeremy",
+    "license": "CC-BY 3.0",
+    "url": "https://static.poly.pizza/19677e8d-48c9-4e1e-b71f-ba792728d1b9.glb"
+  },
+  "tshirts": {
+    "title": "T-Shirts - folded, 2 piles",
+    "author": "sirkitree",
+    "license": "CC-BY 3.0",
+    "url": "https://static.poly.pizza/cb2717e0-1b7c-4521-91b1-9039bde66291.glb"
+  },
+  "umbrella_chairs": {
+    "title": "Umbrella and chairs",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://static.poly.pizza/3535ba00-a0f1-42a3-bc87-d6b3ae23ca26.glb"
+  },
+  "workbench_k": {
+    "title": "Workbench",
+    "author": "Kenney",
+    "license": "CC0 1.0",
+    "url": "https://static.poly.pizza/bdac0bfa-2f3d-4884-b276-fdddf0d4719e.glb"
+  },
+  "balloon_b": {
+    "title": "Hot air balloon",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "(one of the two 'Hot air balloon' Poly by Google uploads, same size)"
+  },
+  "helmet_football": {
+    "title": "Football helmet",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://static.poly.pizza/706e77b3-1191-4e9f-b78e-7b1eadd287e7.glb"
+  },
+  "snail_red": {
+    "title": "Snail",
+    "author": "jeremy",
+    "license": "CC-BY 3.0",
+    "url": "https://static.poly.pizza/e59018c4-90ae-4ab9-bcf1-d5e346acc27b.glb"
+  },
+  "turtle_green": {
+    "title": "Turtle",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://static.poly.pizza/4a6957fa-543c-4e64-b6cf-7e9d5523026a.glb"
+  },
+  "schoolhouse_red": {
+    "title": "Schoolhouse",
+    "author": "jeremy",
+    "license": "CC-BY 3.0",
+    "url": "https://static.poly.pizza/2cf6c213-5b5c-4ee7-9220-21e36300e2dd.glb"
+  },
+  "lettuce_head": {
+    "title": "Lettuce",
+    "author": "Kay Lousberg",
+    "license": "CC0 1.0",
+    "url": "https://static.poly.pizza/ec1a6f47-824b-4f13-8f35-a71c49318c0d.glb"
+  },
+  "lettuce_leaf": {
+    "title": "Lettuce",
+    "author": "Kay Lousberg",
+    "license": "CC0 1.0",
+    "url": "https://static.poly.pizza/30efa6c4-b234-480c-85fa-29d82ebe056b.glb"
+  },
+  "salad_bowl": {
+    "title": "Salad Bowl",
+    "author": "Jarlan Perez",
+    "license": "CC-BY 3.0",
+    "url": "https://static.poly.pizza/105b0ae4-5ec7-4629-878a-f4540994a454.glb"
+  },
+  "bench_yellow": {
+    "title": "Bench",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://static.poly.pizza/81698b0d-6734-4ffd-8cbe-e8990f8c31ef.glb"
+  },
+  "mustache": {
+    "title": "Mustache",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://static.poly.pizza/9d63c347-c4ba-49b8-ba2f-55d237556b87.glb"
+  },
+  "grad_cap": {
+    "title": "Graduation cap",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://static.poly.pizza/65c6f44d-b6da-42f4-8c6c-b679cf960be0.glb"
+  },
+  "lettuce_crate": {
+    "title": "Crate Lettuce",
+    "author": "Kay Lousberg",
+    "license": "CC0 1.0",
+    "url": "https://static.poly.pizza/09012065-5583-42a4-bb5a-35d5099b5d7f.glb"
+  },
+  "shiba": {
+    "title": "Shiba Inu",
+    "author": "Quaternius",
+    "license": "CC0 1.0",
+    "url": "https://static.poly.pizza/ba6d0ee3-bcc0-4ef0-9d3c-a3e245b41c77.glb"
+  },
+  "megaphone": {
+    "title": "Megaphone",
+    "author": "4444ESOUSA",
+    "license": "CC-BY 3.0",
+    "url": "https://static.poly.pizza/4d99e841-1ba0-41ce-9b64-e0fdf9e2ae57.glb"
+  },
+  "pedestal_q": {
+    "title": "Pedestal",
+    "author": "Quaternius",
+    "license": "CC0 1.0",
+    "url": "https://static.poly.pizza/cc5afa7b-86ed-44d0-9521-709ade03fda3.glb"
+  },
+  "trophy_ct": {
+    "title": "Trophy",
+    "author": "CreativeTrio",
+    "license": "CC0 1.0",
+    "url": "https://static.poly.pizza/b56b0827-c9f6-46e6-9a5d-160225686ee7.glb"
+  },
+  "calendar_j": {
+    "title": "Calendar",
+    "author": "jeremy",
+    "license": "CC-BY 3.0",
+    "url": "https://static.poly.pizza/f2f046b5-41eb-4884-9920-ed29ced227e8.glb"
+  },
+  "blackboard_j": {
+    "title": "Blackboard",
+    "author": "jeremy",
+    "license": "CC-BY 3.0",
+    "url": "https://static.poly.pizza/5b2e58a1-1f06-4824-8840-5d365f0e005e.glb"
+  },
+  "lantern_kl": {
+    "title": "Lantern",
+    "author": "Kay Lousberg",
+    "license": "CC0 1.0",
+    "url": "https://static.poly.pizza/ecbc7b04-09ca-4068-bb3c-4e5ce1163c9a.glb"
+  },
+  "ruler_pg": {
+    "title": "Ruler",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://static.poly.pizza/27a40e42-99fe-4fcf-ba5e-1bb45335a7c4.glb"
+  },
+  "palm_q": {
+    "title": "Palm Tree",
+    "author": "Quaternius",
+    "license": "CC0 1.0",
+    "url": "https://static.poly.pizza/4c17decd-3087-4afe-9611-cfd92cca47cd.glb"
+  },
+  "tophat_pg": {
+    "title": "Top hat",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://static.poly.pizza/8b57048e-81b3-49cb-b6d9-6b23ace1a92c.glb"
+  },
+  "skateboard_k": {
+    "title": "Skateboard",
+    "author": "Kenney",
+    "license": "CC0 1.0",
+    "url": "https://static.poly.pizza/1644e9b6-8917-4a90-b37a-ad32a5070336.glb"
+  },
+  "desk_jg": {
+    "title": "school desk",
+    "author": "Jonathan Granskog",
+    "license": "CC-BY 3.0",
+    "url": "https://static.poly.pizza/564c113e-7bef-4530-9443-a5cd1c41c2d7.glb"
+  },
+  "medal_ribbon": {
+    "title": "Blue ribbon",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://static.poly.pizza/c73ad6df-591d-42bc-a5fa-6eeeb8f1e4f1.glb"
+  },
+  "beagle_pg": {
+    "title": "Beagle",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://static.poly.pizza/75de184c-31e8-4343-8ce3-ffaaf256c32e.glb"
+  },
+  "solar_flat": {
+    "title": "Flat Solar Panel",
+    "author": "michu",
+    "license": "CC0 1.0",
+    "url": "https://static.poly.pizza/f42478ff-bce3-40f7-9373-aea898515abc.glb"
+  },
+  "solar_q": {
+    "title": "Solar Panel",
+    "author": "Quaternius",
+    "license": "CC0 1.0",
+    "url": "https://static.poly.pizza/7a7d151e-b40a-4f5f-9372-7d5c9fb18072.glb"
+  },
+  "mushroom_q": {
+    "title": "Mushroom",
+    "author": "Quaternius",
+    "license": "CC0 1.0",
+    "url": "https://static.poly.pizza/c30dcc3b-c43d-4ce8-9b2d-6dd942b81fd7.glb"
+  },
+  "mushrooms_q": {
+    "title": "Mushroom",
+    "author": "Quaternius",
+    "license": "CC0 1.0",
+    "url": "https://static.poly.pizza/abade6e4-375f-457a-898e-66644673f54e.glb"
+  },
+  "mushrooms_db": {
+    "title": "Mushrooms",
+    "author": "Danni Bittman",
+    "license": "CC-BY 3.0",
+    "url": "https://static.poly.pizza/cadd7ed0-d0c9-4578-a5b6-9898a6f5bea9.glb"
+  },
+  "server_rack": {
+    "title": "server rack",
+    "author": "Jeremy Eyring",
+    "license": "CC-BY 3.0",
+    "url": "https://static.poly.pizza/a9b585dc-68f4-4a3b-a6b2-ec729cb92aa3.glb"
+  },
+  "server_rack2": {
+    "title": "ASW Stereo Rack 1",
+    "author": "TRASH - TANUKI",
+    "license": "CC-BY 3.0",
+    "url": "https://static.poly.pizza/90f9f13e-750c-41fa-82c1-51f7c6f08676.glb"
+  },
+  "monitor_pg": {
+    "title": "Monitor",
+    "author": "Zsky",
+    "license": "CC-BY 3.0",
+    "url": "https://static.poly.pizza/6c463197-7b41-4adc-ba6a-158ddca043be.glb"
+  },
+  "pipes_panel_q": {
+    "title": "Pipes Panel",
+    "author": "Quaternius",
+    "license": "CC0 1.0",
+    "url": "https://static.poly.pizza/681da577-8a74-49aa-806b-643a5732c368.glb"
+  },
+  "cockpit_pg": {
+    "title": "Cockpit control center",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://static.poly.pizza/a73d9209-7bf8-45d0-aeb9-8c9e5e5fe987.glb"
+  },
+  "lab_table": {
+    "title": "Lab Table",
+    "author": "Ali12",
+    "license": "CC-BY 3.0",
+    "url": "https://static.poly.pizza/82b0c83d-6117-4e9b-8e3b-87dff4fcfb43.glb"
+  },
+  "lab_equip": {
+    "title": "Blocks Lab Equipment",
+    "author": "Don Carson",
+    "license": "CC-BY 3.0",
+    "url": "https://static.poly.pizza/8fb693ac-4fbd-40f8-a8b4-df356407485e.glb"
+  },
+  "generator_ks": {
+    "title": "Generator",
+    "author": "KolosStudios",
+    "license": "CC-BY 3.0",
+    "url": "https://static.poly.pizza/e9fc0901-7600-48f4-881d-b546f3df4cec.glb"
+  },
+  "pipes_q": {
+    "title": "Pipes",
+    "author": "Quaternius",
+    "license": "CC0 1.0",
+    "url": "https://static.poly.pizza/ab52d5ee-95b3-4842-b2b8-27151a67275b.glb"
+  },
+  "pine_a": {
+    "title": "Pine",
+    "author": "Quaternius",
+    "license": "CC0 1.0",
+    "url": "https://static.poly.pizza/712aaefa-ae7f-4cb3-8834-a1b8860df3b2.glb"
+  },
+  "pine_b": {
+    "title": "Pine Tree",
+    "author": "Danni Bittman",
+    "license": "CC-BY 3.0",
+    "url": "https://static.poly.pizza/988514c3-d703-4532-af77-826c935dc75c.glb"
+  },
+  "flashlight_br": {
+    "title": "Flashlight",
+    "author": "Bruno Oliveira",
+    "license": "CC-BY 3.0",
+    "url": "https://static.poly.pizza/82e1bb6b-c322-4663-ba6e-a44f146bcd41.glb"
+  },
+  "fence_q": {
+    "title": "Fence",
+    "author": "Quaternius",
+    "license": "CC0 1.0",
+    "url": "https://static.poly.pizza/e53463b2-c5e8-4734-bc36-9ea8581ab148.glb"
+  },
+  "fence_tall": {
+    "title": "Fence Fortified",
+    "author": "Kenney",
+    "license": "CC0 1.0",
+    "url": "https://static.poly.pizza/853cbd5c-2f05-45ef-a90c-cae124875fb8.glb"
+  },
+  "mountain_snow_ct": {
+    "title": "Snow-capped Mountain",
+    "author": "Chris Tarello",
+    "license": "CC-BY 3.0",
+    "url": "https://static.poly.pizza/22ba1964-dbdd-4cb2-8f2c-372b723b6564.glb"
+  },
+  "mountain_q": {
+    "title": "Mountain",
+    "author": "Quaternius",
+    "license": "CC0 1.0",
+    "url": "https://static.poly.pizza/5642bd4a-1742-4025-9700-511a7a55c0b2.glb"
+  },
+  "mountains_q": {
+    "title": "Mountains",
+    "author": "Quaternius",
+    "license": "CC0 1.0",
+    "url": "https://static.poly.pizza/37567fee-ed12-4122-a1ae-ffe14b378739.glb"
+  },
+  "mountain_group_q": {
+    "title": "Mountain Group",
+    "author": "Quaternius",
+    "license": "CC0 1.0",
+    "url": "https://static.poly.pizza/f01e8d13-d978-4d21-8980-d03b907fe362.glb"
+  },
+  "mountain_jr": {
+    "title": "Mountain",
+    "author": "jeremy",
+    "license": "CC-BY 3.0",
+    "url": "https://static.poly.pizza/70738c0e-cbf0-4605-8c30-ed1ec598d5ed.glb"
+  },
+  "mountain_mc": {
+    "title": "Mountain with Snow",
+    "author": "Matthew Creighton",
+    "license": "CC-BY 3.0",
+    "url": "https://static.poly.pizza/ada06a44-8a78-4cb5-b989-f1abe51ee9d7.glb"
+  },
+  "watchtower_pp": {
+    "title": "Guard Tower",
+    "author": "Quaternius",
+    "license": "CC0 1.0",
+    "url": "https://static.poly.pizza/5d56ff95-db7a-43d6-997f-e9eea3f13f53.glb"
+  },
+  "armchair_red": {
+    "title": "Armchair",
+    "author": "jeremy",
+    "license": "CC-BY 3.0",
+    "url": "https://static.poly.pizza/5c9faece-22af-49d5-a944-6e13abbde1d1.glb"
+  },
+  "alarm_clock": {
+    "title": "Alarm Clock",
+    "author": "CreativeTrio",
+    "license": "CC0 1.0",
+    "url": "https://static.poly.pizza/d86c60be-ae6e-4757-9c9c-0531796c24c2.glb"
+  },
+  "frame_pp": {
+    "title": "Picture frame",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://static.poly.pizza/2cd2a310-eb90-4b6a-92f9-b9d5daeedfa5.glb"
+  },
+  "backpack_green": {
+    "title": "Backpack",
+    "author": "Alex Safayan",
+    "license": "CC-BY 3.0",
+    "url": "https://static.poly.pizza/7fedfc19-9a30-48bd-ae6f-0b5791734472.glb"
+  },
+  "backpack_red": {
+    "title": "Backpack",
+    "author": "Emmett “TawpShelf” Baber",
+    "license": "CC-BY 3.0",
+    "url": "https://static.poly.pizza/82de9a20-3afe-471c-a2ba-573ffc0a1a35.glb"
+  },
+  "tomato_pp": {
+    "title": "Tomato",
+    "author": "Kay Lousberg",
+    "license": "CC0 1.0",
+    "url": "https://static.poly.pizza/5d80952b-de29-4fb0-9863-cdbd6a8b40c9.glb"
+  },
+  "tomato_crate": {
+    "title": "Crate of Tomatoes",
+    "author": "Kay Lousberg",
+    "license": "CC0 1.0",
+    "url": "https://static.poly.pizza/ae678f90-d1b5-4ed3-9bb9-ef313cd06113.glb"
+  },
+  "clocktower_pp": {
+    "title": "Stone Tower",
+    "author": "Quaternius",
+    "license": "CC0 1.0",
+    "url": "https://static.poly.pizza/9d0ad85b-a250-4197-a5d3-8bac9f463004.glb"
+  },
+  "vines_a": {
+    "title": "Vines",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://static.poly.pizza/27cfc103-f86a-4439-b584-8ba1d9dd44a4.glb"
+  },
+  "vines_b": {
+    "title": "Ranking plant",
+    "author": "Jakob Hippe",
+    "license": "CC-BY 3.0",
+    "url": "https://static.poly.pizza/5953d6dd-d23f-4ce9-b45e-48fee7bb0cd4.glb"
+  },
+  "vine_climb": {
+    "title": "Vine",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://static.poly.pizza/dc9805e2-c804-4750-aee3-96451440392e.glb"
+  },
+  "bin_green": {
+    "title": "Trashcan",
+    "author": "Quaternius",
+    "license": "CC0 1.0",
+    "url": "https://static.poly.pizza/aa75d363-49ae-4066-be9b-a875f9da4cb9.glb"
+  },
+  "mail_truck": {
+    "title": "Truck",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://static.poly.pizza/ea3c177a-296d-438b-bcca-26bfdad66046.glb"
+  },
+  "sedan_pale": {
+    "title": "Car",
+    "author": "Quaternius",
+    "license": "CC0 1.0",
+    "url": "https://static.poly.pizza/59a67a6c-490e-472e-bae6-5a4d2541f1c7.glb"
+  },
+  "suitcase_hard": {
+    "title": "Suitcase",
+    "author": "J-Toastie",
+    "license": "CC-BY 3.0",
+    "url": "https://static.poly.pizza/ead768a5-f77f-43f1-ab9f-bf264710ad34.glb"
+  },
+  "juice_box": {
+    "title": "TIME HOTEL 1.18",
+    "author": "S. Paul Michael",
+    "license": "CC-BY 3.0",
+    "url": "https://static.poly.pizza/7c5edb66-94ef-4bef-9919-5d5f89fb13e1.glb"
+  },
+  "lunch_bag": {
+    "title": "Bag",
+    "author": "Kenney",
+    "license": "CC0 1.0",
+    "url": "https://static.poly.pizza/4473a789-f73a-47d4-b73a-0e015b643325.glb"
+  },
+  "glasses_round": {
+    "title": "Glasses",
+    "author": "iPoly3D",
+    "license": "CC0 1.0",
+    "url": "https://static.poly.pizza/4f5cf8fc-1f56-4b79-a3bb-e216a3c401b5.glb"
+  },
+  "grill_kettle": {
+    "title": "Barbecue Grill",
+    "author": "Jason Toff",
+    "license": "CC-BY 3.0",
+    "url": "https://static.poly.pizza/399e45ee-79cb-44b3-ab52-d29df72b960b.glb"
+  },
+  "bathtub_claw": {
+    "title": "Tub",
+    "author": "sirkitree",
+    "license": "CC-BY 3.0",
+    "url": "https://static.poly.pizza/2e1f9160-b5a8-4b96-ac4f-a264cac89a09.glb"
+  },
+  "bubble_bath": {
+    "title": "Bath",
+    "author": "Isa Lousberg",
+    "license": "CC0 1.0",
+    "url": "https://static.poly.pizza/263a8466-d0f4-4f09-9ed6-117413d835ed.glb"
+  },
+  "house_porch": {
+    "title": "Farm house",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://static.poly.pizza/fedcf063-38c2-4ece-b064-f29960dd2193.glb"
+  },
+  "door_panel": {
+    "title": "Door",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://static.poly.pizza/845f0240-0cb0-4e6a-9497-c861c778d219.glb"
+  },
+  "window_sash": {
+    "title": "Window Small",
+    "author": "Quaternius",
+    "license": "CC0 1.0",
+    "url": "https://static.poly.pizza/0ab1cc08-63fe-4b22-a166-ea8ac20ae307.glb"
+  },
+  "curtains_white": {
+    "title": "Curtain",
+    "author": "J-Toastie",
+    "license": "CC-BY 3.0",
+    "url": "https://static.poly.pizza/83d3b9ba-5825-4cc8-a00f-9853089e181f.glb"
+  },
+  "picket_fence": {
+    "title": "Picket Fence",
+    "author": "PIOWAG",
+    "license": "CC-BY 3.0",
+    "url": "https://static.poly.pizza/207b9514-b5af-4580-acac-4bfcbb732dfa.glb"
+  },
+  "flower_red": {
+    "title": "Flower",
+    "author": "jeremy",
+    "license": "CC-BY 3.0",
+    "url": "https://static.poly.pizza/ddd583fe-ae87-4479-820b-99ccb5932390.glb"
+  },
+  "porch_lamp": {
+    "title": "Sconce light",
+    "author": "jrich01",
+    "license": "CC-BY 3.0",
+    "url": "https://static.poly.pizza/a244bcc2-49bd-4f47-93cb-7a3337dc49a8.glb"
+  },
+  "bird_fly": {
+    "title": "Bird",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://static.poly.pizza/990167ef-5943-4198-9da5-e6b2ff2bcd69.glb"
+  },
+  "bird_crow": {
+    "title": "Crow",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://static.poly.pizza/1c028e7d-76a8-4711-b6e9-b279e71f985b.glb"
+  },
+  "tree_red": {
+    "title": "Twisted Tree",
+    "author": "Quaternius",
+    "license": "CC0 1.0",
+    "url": "https://static.poly.pizza/0e8292f8-f8ac-4483-987f-93386f07ea58.glb"
+  },
+  "tree_yellow": {
+    "title": "Fall Tree V1",
+    "author": "Danni Bittman",
+    "license": "CC-BY 3.0",
+    "url": "https://static.poly.pizza/b66d1fc0-2259-4508-a7f8-20267aab1060.glb"
+  },
+  "pillow_sq": {
+    "title": "Cushion",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://static.poly.pizza/346b6e45-b34f-4f29-a5c8-3832ee48c3d3.glb"
+  },
+  "pillows_pair": {
+    "title": "Pillows",
+    "author": "Rendercore",
+    "license": "CC-BY 3.0",
+    "url": "https://static.poly.pizza/7ad8fbde-ff61-4ea4-8bc3-ee5b47f00c48.glb"
+  },
+  "rug_round": {
+    "title": "Rug Round",
+    "author": "Kenney",
+    "license": "CC0 1.0",
+    "url": "https://static.poly.pizza/06a5cc94-d146-4ee6-8506-1be516dc4dbd.glb"
+  },
+  "rubber_duck": {
+    "title": "Rubber Duck",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://static.poly.pizza/24b260d5-9aeb-4fe0-8c75-20a1928e2821.glb"
+  },
+  "steering_wheel": {
+    "title": "Steering wheel",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://static.poly.pizza/d5fcf82b-2c1f-4655-82ab-f83f003d7a62.glb"
+  },
+  "plant_monstera": {
+    "title": "Houseplant",
+    "author": "Quaternius",
+    "license": "CC0 1.0",
+    "url": "https://static.poly.pizza/1683c0b1-4dd9-4d45-910e-cf3e46f163f5.glb"
+  },
+  "couch_brown": {
+    "title": "Couch Large",
+    "author": "Quaternius",
+    "license": "CC0 1.0",
+    "url": "https://static.poly.pizza/7ac6188b-72be-4c82-81c8-85deab020a1c.glb"
+  },
+  "doormat": {
+    "title": "Door mat",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://static.poly.pizza/b68d63b3-7f05-43bf-9bd6-507ab6d5166d.glb"
+  },
+  "binoculars": {
+    "title": "Binoculars",
+    "author": "Voxel_dev",
+    "license": "CC0 1.0",
+    "url": "https://static.poly.pizza/2c2a1082-c325-47c0-bf23-93b0effa6392.glb"
+  },
+  "sandcastle_pg": {
+    "title": "Sandcastle",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://static.poly.pizza/d1b0c25e-b538-4e4f-bcc9-f59752b78a5f.glb"
+  },
+  "balloon_pg": {
+    "title": "Balloon",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://static.poly.pizza/7a51025e-d604-4282-b102-cdf80f92e693.glb"
+  },
+  "balloons_bunch": {
+    "title": "Balloons",
+    "author": "Jarlan Perez",
+    "license": "CC-BY 3.0",
+    "url": "https://static.poly.pizza/a0f6c39f-44cb-41bf-9d47-d9be49c0c58e.glb"
+  },
+  "chair_wood": {
+    "title": "Chair",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://static.poly.pizza/339035dc-0090-42d2-aaee-6261a0f2169b.glb"
+  },
+  "bedroll_k": {
+    "title": "Bedroll",
+    "author": "Kenney",
+    "license": "CC0 1.0",
+    "url": "https://static.poly.pizza/3aa0d924-b63c-4168-a48b-d0cb603363a3.glb"
+  },
+  "books_ct": {
+    "title": "Books",
+    "author": "CreativeTrio",
+    "license": "CC0 1.0",
+    "url": "https://static.poly.pizza/dfbb9f38-a5de-41d7-bcbf-0a0929f3c53d.glb"
+  },
+  "plate_pg": {
+    "title": "Plate",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://static.poly.pizza/aa99afcf-9381-437d-a6b6-d121abfc760b.glb"
+  },
+  "banner_q": {
+    "title": "Banner",
+    "author": "Quaternius",
+    "license": "CC0 1.0",
+    "url": "https://static.poly.pizza/8dbef592-d525-461a-8107-2e7d7a70941c.glb"
+  },
+  "castle_gate_q": {
+    "title": "Castle Gate",
+    "author": "Quaternius",
+    "license": "CC0 1.0",
+    "url": "https://static.poly.pizza/7517b51c-f2cc-4b87-bf56-22355c7754cb.glb"
+  },
+  "tv_vintage_k": {
+    "title": "Television Vintage",
+    "author": "Kenney",
+    "license": "CC0 1.0",
+    "url": "https://static.poly.pizza/143e03b7-3ca1-4f18-a7b4-85143ce1e174.glb"
+  },
+  "tv_retro": {
+    "title": "old time tv",
+    "author": "Jeff Larson",
+    "license": "CC-BY 3.0",
+    "url": "https://static.poly.pizza/dfa5b531-4152-405c-8520-c5f0d741ca51.glb"
+  },
+  "mug_white": {
+    "title": "Mug",
+    "author": "MilkAndBanana",
+    "license": "CC0 1.0",
+    "url": "https://static.poly.pizza/f1ca63bb-8da2-490c-aa79-0c7511f250fe.glb"
+  },
+  "cliff_red": {
+    "title": "Cliff",
+    "author": "Poly by Google",
+    "license": "CC-BY 3.0",
+    "url": "https://static.poly.pizza/6617057b-89f6-43fa-97be-3c8e8ba129b2.glb"
+  },
+  "rock_red_q": {
+    "title": "Rock Large",
+    "author": "Quaternius",
+    "license": "CC0 1.0",
+    "url": "https://static.poly.pizza/c14651f6-9ef8-41e8-8aca-cafed61d9ca2.glb"
+  },
+  "rock_pillars_q": {
+    "title": "Rock Large",
+    "author": "Quaternius",
+    "license": "CC0 1.0",
+    "url": "https://static.poly.pizza/d7bc2b98-2c73-4e78-b0bd-e5e24d65734a.glb"
+  },
+  "townhall_q": {
+    "title": "Big Building",
+    "author": "Quaternius",
+    "license": "CC0 1.0",
+    "url": "https://static.poly.pizza/6c49f4dd-c032-4e50-b257-68bbe01bcf16.glb"
+  },
+  "pond_j": {
+    "title": "Pond",
+    "author": "jeremy",
+    "license": "CC-BY 3.0",
+    "url": "https://static.poly.pizza/d504798f-47cf-4af9-bcdc-45c5e2ff1e86.glb"
+  },
+  "locker_red": {
+    "title": "Red Locker",
+    "author": "TRASH - TANUKI",
+    "license": "CC-BY 3.0",
+    "url": "https://static.poly.pizza/4ea04427-0173-41d4-94d1-ef2cfc819d4c.glb"
+  },
+  "lockers_row": {
+    "title": "TT - A lot of red lockers",
+    "author": "TRASH - TANUKI",
+    "license": "CC-BY 3.0",
+    "url": "https://static.poly.pizza/6ff948a1-aa7e-430c-bb80-8432cd14e462.glb"
+  },
+  "watertower_q": {
+    "title": "Water Tower",
+    "author": "Quaternius",
+    "license": "CC0 1.0",
+    "url": "https://static.poly.pizza/abaa700a-0aaf-4baa-aa8b-b29d1fc12a0a.glb"
+  },
+  "arch_gate_kl": {
+    "title": "Arch Gate",
+    "author": "Kay Lousberg",
+    "license": "CC0 1.0",
+    "url": "https://static.poly.pizza/0ba4c131-ff44-4304-ad84-03ec91104d9b.glb"
+  },
+  "ballot_box": {
+    "title": "Ballot Box",
+    "author": "Thomas de Rivaz",
+    "license": "CC-BY 3.0",
+    "url": "https://static.poly.pizza/25644a9a-4384-4288-bb47-df3063e827c5.glb"
+  }
+}

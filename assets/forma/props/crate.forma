@@ -1,0 +1,4 @@
+# cardboard box 2x2x1.6 sitting on z=0, tape stripe on top, printed logo square on the -y face
+box_ = box(2, 2, 1.6, z0=0) | bevel(all, 0.04) | mat("card", color=(0.76, 0.58, 0.36), roughness=0.85)
+tape = box(0.5, 2.04, 0.04, z0=1.6) | mat("tape", color=(0.86, 0.74, 0.5), roughness=0.5)
+logo = box(0.8, 0.04, 0.5, at=(0, -1.01, 0.85)) | mat("logo", color=(0.2, 0.3, 0.6), roughness=0.6)

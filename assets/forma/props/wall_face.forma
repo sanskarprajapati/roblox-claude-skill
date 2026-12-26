@@ -1,0 +1,7 @@
+# a cracked chunk of a giant wall with an eye looking out of the crack (~30 wide x 30 tall, front face -y at y=-4).
+# Put it flush into a wall face; the eye ball sits behind the crack, iris toward -y.
+slab = box(30, 8, 30, at=(0, 0, 15)) | cut(extrude2d([(-6, 0), (-2, 3), (3, 2), (7, 0), (3, -2.5), (-2, -2.8)], -6, 6) | rot(90, 0, 0) | move(0, -2, 16)) | mat("wallstone", color=(0.70, 0.66, 0.60), roughness=0.95)
+cracks = box(0.5, 0.6, 8, at=(0, 0, 0)) | rot(0, 30, 0) | move(-8, -4.1, 20.5) | add(box(0.5, 0.6, 7, at=(0, 0, 0)) | rot(0, -40, 0) | move(9, -4.1, 11.5)) | add(box(0.5, 0.6, 6, at=(0, 0, 0)) | rot(0, 70, 0) | move(-10, -4.1, 13)) | mat("crack", color=(0.22, 0.20, 0.18), roughness=1)
+eyeball = sphere(3.4, at=(0, -0.6, 16)) | mat("eyewhite", color=(0.97, 0.95, 0.90), roughness=0.3)
+iris = sphere(1.6) | scale(1, 0.45, 1) | move(0, -3.6, 16) | mat("iris", color=(0.15, 0.55, 0.30), roughness=0.3)
+pupil = sphere(0.8) | scale(1, 0.4, 1) | move(0, -4.15, 16) | mat("pupil", color=(0.03, 0.03, 0.03), roughness=0.2)

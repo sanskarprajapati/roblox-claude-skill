@@ -1,0 +1,5 @@
+dozerbody = box(6, 3.4, 2.2, at=(0, 0, 2.3)) | bevel(all, 0.2) | mat("dozeryellow", color=(0.98, 0.76, 0.08), roughness=0.45)
+dozercab = box(2.6, 3.0, 2.6, at=(-1.2, 0, 4.6)) | bevel(top_rim, 0.2) | mat("dozeryellow", color=(0.98, 0.76, 0.08), roughness=0.45)
+dozerglass = box(2.7, 2.6, 1.5, at=(-1.2, 0, 4.9)) | mat("carglass", color=(0.15, 0.22, 0.30), roughness=0.05, metallic=0.3)
+dozertracks = box(6.4, 1.1, 1.4, at=[(0, 1.75, 0.7), (0, -1.75, 0.7)]) | bevel(sharp, 0.5) | mat("tire", color=(0.08, 0.08, 0.08), roughness=0.9)
+dozerblade = box(0.4, 5.0, 2.0, at=(4.0, 0, 1.2)) | mat("bladegray", color=(0.4, 0.42, 0.45), metallic=0.6, roughness=0.4)

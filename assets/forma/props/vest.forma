@@ -1,0 +1,5 @@
+# teal work vest (flat, as if tossed), ~2.2 wide, 2.4 tall, 0.2 thick, front -y, ID badge on the left chest
+body = box(2.2, 0.2, 2.4, z0=0) | mat("vest", color=(0.1, 0.6, 0.6), roughness=0.7)
+neck = box(0.8, 0.24, 0.6, at=(0, 0, 2.15)) | mat("gap", color=(0.05, 0.3, 0.3), roughness=0.8)
+stripe = box(2.22, 0.22, 0.18, at=(0, 0, 0.9)) | mat("reflect", color=(0.95, 0.95, 0.6), roughness=0.3)
+badge = box(0.45, 0.06, 0.6, at=(-0.55, -0.12, 1.55)) | mat("badge", color=(1, 1, 1), roughness=0.5)

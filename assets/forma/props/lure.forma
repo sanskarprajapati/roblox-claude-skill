@@ -1,0 +1,5 @@
+def wrow(z) = box(2.2, 0.4, 2.6, at=[(-6 + 3 * i, -6.0, z) for i in range(5)])
+lurebody = sphere(0.6, segs=24) | scale(1.7, 0.75, 0.9) | move(0, 0, -1.2) | mat("lure", color=(1.0, 0.78, 0.20), metallic=0.9, roughness=0.18, emissive=(0.35, 0.22, 0.02))
+lureeye = sphere(0.14, at=[(0.7, -0.38, -1.05), (0.7, 0.38, -1.05)]) | mat("eye", color=(0.05, 0.05, 0.05))
+lurespin = sphere(0.5, segs=16) | scale(0.6, 0.08, 1.0) | move(1.4, 0, -0.6) | add(tube([(0, 0, 0), (1.2, 0, -0.8), (1.05, 0, -1.1)], r=0.04)) | mat("lure2", color=(1.0, 0.90, 0.55), metallic=0.95, roughness=0.1, emissive=(0.3, 0.25, 0.1))
+lurehook = tube([(-1.0, 0, -1.2), (-1.4, 0, -1.6), (-1.4, 0, -2.2), (-1.05, 0, -2.4), (-0.75, 0, -2.15)], r=0.05) | add(cone(0.1, 0, 0.3, at=(-0.72, 0, -2.0))) | mat("steel", color=(0.62, 0.64, 0.68), metallic=0.85, roughness=0.3)

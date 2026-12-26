@@ -1,0 +1,2 @@
+tub = box(7, 3.6, 2.4, at=(0, 0, 1.4)) | bevel(top_rim, 0.4) | cut(box(6.2, 2.8, 2.4, at=(0, 0, 2.2))) | mat("porcelain", color=(0.98, 0.98, 0.98), roughness=0.3)
+tubfeet = sphere(0.3, at=[(-3, -1.4, 0.2), (3, -1.4, 0.2), (-3, 1.4, 0.2), (3, 1.4, 0.2)]) | mat("gold", color=(0.95, 0.78, 0.3), metallic=0.6, roughness=0.3)

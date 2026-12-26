@@ -1,0 +1,6 @@
+# cartoon blue whale ~14 long, faces -y (three +z), belly on z=0; tail flukes at +y
+body = sphere(1) | scale(3.6, 7, 3) | move(0, 0, 3) | mat("whale", color=(0.25, 0.45, 0.78), roughness=0.5)
+belly = sphere(1) | scale(3.0, 6.0, 1.6) | move(0, -0.6, 1.6) | mat("belly", color=(0.85, 0.9, 0.95), roughness=0.6)
+tail = cone(1.2, 0.5, 4) | rot(-90, 0, 0) | move(0, 8.5, 3.2) | mat("whale", color=(0.25, 0.45, 0.78), roughness=0.5)
+fluke = box(6, 1.6, 0.4, at=(0, 10.8, 3.4)) | bevel(vertical, 0.6) | mat("whale", color=(0.25, 0.45, 0.78), roughness=0.5)
+eyes = sphere(0.35, at=[(-2.9, -3.6, 3.6), (2.9, -3.6, 3.6)]) | mat("eye", color=(0.05, 0.05, 0.08), roughness=0.2)

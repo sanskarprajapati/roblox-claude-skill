@@ -1,0 +1,1 @@
+finger = cyl(0.3, 2.2, segs=16, at=(0, 0, 1.1)) | add(sphere(0.3, at=(0, 0, 2.2))) | mat("skinf", color=(0.98, 0.84, 0.68), roughness=0.6)

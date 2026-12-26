@@ -1,0 +1,2 @@
+birdbath = revolve([(0, 0), (1.0, 0), (1.0, 0.2), (0.35, 0.5), (0.3, 2.4), (1.6, 2.7), (1.7, 3.1), (0, 3.0)], segs=40) | mat("gold", color=(1.0, 0.78, 0.2), metallic=1.0, roughness=0.2)
+birdwater = cyl(1.45, 0.06, segs=32, at=(0, 0, 3.02)) | mat("water", color=(0.35, 0.65, 0.92), roughness=0.08, emissive=(0.1, 0.2, 0.35), emissive_strength=0.4)

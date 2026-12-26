@@ -1,0 +1,8 @@
+catbody = sphere(1) | scale(0.9, 0.75, 1.0) | move(0, 0, 1.0) | mat("catfur", color=(0.95, 0.60, 0.22), roughness=0.9)
+cathead = sphere(0.62, at=(0, -0.45, 2.15)) | mat("catfur", color=(0.95, 0.60, 0.22), roughness=0.9)
+catears = cone(0.25, 0, 0.45, segs=4, at=[(-0.35, -0.45, 2.6), (0.35, -0.45, 2.6)]) | mat("catfur", color=(0.95, 0.60, 0.22), roughness=0.9)
+catmuzzle = sphere(0.28, at=(0, -0.98, 2.0)) | scale(1.2, 0.8, 0.8) | move(0, -0.2, 0.4) | mat("catwhite", color=(0.98, 0.95, 0.90), roughness=0.9)
+cateyes = sphere(0.11, at=[(-0.22, -1.0, 2.3), (0.22, -1.0, 2.3)]) | mat("cateye", color=(0.10, 0.35, 0.10), roughness=0.2)
+catnose = sphere(0.07, at=(0, -1.25, 2.12)) | mat("catnose", color=(0.95, 0.45, 0.55))
+cattail = tube([(0, 0.8, 0.3), (0.6, 1.1, 0.3), (1.0, 0.9, 0.9), (1.1, 0.6, 1.6)], r=0.16) | mat("catfur", color=(0.95, 0.60, 0.22), roughness=0.9)
+catstripes = box(0.15, 1.2, 0.12, at=[(-0.3, 0.1, 1.85), (0.3, 0.1, 1.85)]) | mat("catstripe", color=(0.75, 0.38, 0.10), roughness=0.9)

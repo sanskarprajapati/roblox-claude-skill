@@ -1,0 +1,4 @@
+# grand front door slab 4 wide x 8 tall x 0.35; hinge edge at x=0 (slab spans x 0..4), front -y; swing about z (three y) to kick it in
+slab = box(4, 0.35, 8, at=(2, 0, 4)) | mat("door", color=(0.36, 0.18, 0.1), roughness=0.6)
+panels = box(1.3, 0.1, 2.6, at=[(1.1, -0.2, 5.6), (2.9, -0.2, 5.6), (1.1, -0.2, 2.2), (2.9, -0.2, 2.2)]) | mat("panel", color=(0.28, 0.13, 0.07), roughness=0.6)
+knob = sphere(0.18, at=(3.5, -0.35, 3.8)) | mat("brass", color=(0.9, 0.72, 0.3), metallic=0.9, roughness=0.25)

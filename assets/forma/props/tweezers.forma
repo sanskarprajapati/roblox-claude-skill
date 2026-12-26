@@ -1,0 +1,1 @@
+tweez = box(0.08, 0.04, 1.8) | rot(0, 6, 0) | move(-0.1, 0, 0.9) | add(box(0.08, 0.04, 1.8) | rot(0, -6, 0) | move(0.1, 0, 0.9)) | mat("steel", color=(0.62, 0.64, 0.68), metallic=0.85, roughness=0.3)

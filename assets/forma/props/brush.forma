@@ -1,0 +1,3 @@
+brushh = cyl(0.06, 1.2, segs=10, at=(0, 0, 0.9)) | mat("brushwood", color=(0.85, 0.65, 0.35))
+brushf = cyl(0.09, 0.25, segs=10, at=(0, 0, 0.2)) | mat("steel", color=(0.62, 0.64, 0.68), metallic=0.85, roughness=0.3)
+brusht = cone(0.02, 0.1, 0.25, at=(0, 0, 0)) | mat("redpaint", color=(0.85, 0.08, 0.08), roughness=0.4)

@@ -1,0 +1,6 @@
+# monster head that opens like a flower of teeth; origin = neck (put it on an R6 torso in place of the head). ~3 tall, 5 petals leaning out, teeth on the inside.
+throat = sphere(0.62, at=(0, 0, 0.7)) | mat("throat", color=(0.32, 0.02, 0.06), roughness=0.6)
+stem = cyl(0.45, 0.6, segs=16, at=(0, 0, 0.25)) | mat("skin", color=(0.93, 0.78, 0.66), roughness=0.6)
+petals = sphere(0.5) | scale(0.95, 0.3, 2.0) | rot(38, 0, 0) | move(0, -0.9, 1.6) | radial(5, r=0) | mat("petal", color=(0.86, 0.32, 0.38), roughness=0.55)
+def tooth(x, y, z) = cone(0.14, 0.0, 0.5) | rot(-52, 0, 0) | move(x, y, z)
+teeth = tooth(0, -0.52, 1.39) | add(tooth(-0.3, -0.8, 1.76)) | add(tooth(0.3, -0.8, 1.76)) | add(tooth(0, -1.1, 2.14)) | add(tooth(-0.28, -1.05, 2.1)) | add(tooth(0.28, -1.05, 2.1)) | radial(5, r=0) | mat("tooth", color=(0.98, 0.96, 0.88), roughness=0.35)

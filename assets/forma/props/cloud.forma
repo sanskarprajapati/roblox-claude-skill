@@ -1,0 +1,2 @@
+def wrow(z) = box(2.2, 0.4, 2.6, at=[(-6 + 3 * i, -6.0, z) for i in range(5)])
+cloud = sphere(3, segs=20, at=[(-4, 0, 0), (0, 0.5, 1.3), (4, 0, 0.2), (2, -1.5, -0.2), (-2, 1.6, -0.1)]) | scale(1.2, 0.9, 0.8) | mat("cloud", color=(0.99, 0.99, 1.0), roughness=0.95)

@@ -1,0 +1,2 @@
+broccoli = cyl(0.16, 0.7, segs=10, z0=0) | mat("stalk", color=(0.6, 0.8, 0.35), roughness=0.7)
+broctop = sphere(0.28, at=[(0, 0, 0.8), (0.22, 0.1, 0.7), (-0.2, 0.12, 0.72), (0.05, -0.22, 0.72)]) | mat("broc", color=(0.18, 0.55, 0.2), roughness=0.9)

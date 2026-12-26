@@ -1,0 +1,7 @@
+# green metal dumpster 7x3.6, ~3.6 tall, front -y; lid = separate part (hinged at the back top edge, y +1.8, z 3.3) so code can flip it open.
+bin = box(7, 3.6, 3.2, z0=0.3) | bevel(vertical, 0.15) | mat("bin", color=(0.16, 0.42, 0.24), metallic=0.4, roughness=0.6)
+rim = box(7.3, 3.9, 0.25, z0=3.3) | mat("rim", color=(0.12, 0.3, 0.18), metallic=0.4, roughness=0.6)
+lid = box(7.2, 3.8, 0.18) | move(0, -1.9, 0.09) | rot(0, 0, 0) | move(0, 1.9, 3.55) | mat("lid", color=(0.1, 0.24, 0.14), metallic=0.3, roughness=0.6)
+ribs = box(0.25, 0.2, 2.6, at=[(-2.4, -1.85, 1.8), (0, -1.85, 1.8), (2.4, -1.85, 1.8)]) | mat("rim", color=(0.12, 0.3, 0.18), metallic=0.4, roughness=0.6)
+wheels = cyl(0.3, 0.25, segs=12, axis=y, at=[(-3, -1.4, 0.3), (3, -1.4, 0.3), (-3, 1.4, 0.3), (3, 1.4, 0.3)]) | mat("tyre", color=(0.08, 0.08, 0.08), roughness=0.8)
+label = text3d("TRASH", height=0.7, depth=0.06) | rot(90, 0, 0) | move(0, -1.88, 2.2) | mat("paint", color=(0.95, 0.9, 0.7), roughness=0.6)

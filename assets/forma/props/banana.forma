@@ -1,0 +1,1 @@
+banana = arc_tube(center=(0, 0, 0), rx=0.9, rz=0.9, start=-60, end=60, r=0.2) | mat("banana", color=(0.98, 0.86, 0.22), roughness=0.6)

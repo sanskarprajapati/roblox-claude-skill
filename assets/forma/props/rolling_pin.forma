@@ -1,0 +1,2 @@
+rp_body = cyl(0.32, 2.2, segs=24, at=(0, 0, 0)) | rot(0, 90, 0) | mat("rpwood", color=(0.9, 0.72, 0.5), roughness=0.6)
+rp_handles = cyl(0.13, 0.7, segs=12, at=[(0, 0, -1.45), (0, 0, 1.45)]) | rot(0, 90, 0) | mat("rpwood2", color=(0.7, 0.45, 0.28), roughness=0.6)

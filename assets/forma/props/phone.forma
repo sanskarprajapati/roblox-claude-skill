@@ -1,0 +1,1 @@
+phone = box(0.55, 0.1, 1.0) | bevel(vertical, 0.08) | mat("phone", color=(0.1, 0.1, 0.12), roughness=0.3)

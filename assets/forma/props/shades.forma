@@ -1,0 +1,1 @@
+shades = box(0.5, 0.06, 0.32, at=[(-0.3, 0, 0), (0.3, 0, 0)]) | bevel(all, 0.08) | add(box(0.22, 0.05, 0.05, at=(0, 0, 0.08))) | mat("shades", color=(0.05, 0.05, 0.06), metallic=0.5, roughness=0.15)

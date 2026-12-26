@@ -1,0 +1,1 @@
+stop = text3d("STOP", height=6, depth=0.25) | mat("whitepaint", color=(0.99, 0.99, 0.99), roughness=0.3)

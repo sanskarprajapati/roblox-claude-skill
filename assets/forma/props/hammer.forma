@@ -1,0 +1,2 @@
+hammerw = cyl(0.12, 2.4, segs=12, at=(0, 0, 1.2)) | mat("woodh", color=(0.70, 0.48, 0.26), roughness=0.7)
+hammerh = box(1.4, 0.45, 0.45, at=(0.1, 0, 2.5)) | mat("steel", color=(0.62, 0.64, 0.68), metallic=0.85, roughness=0.3)

@@ -1,0 +1,10 @@
+node_modules/
+out/
+.DS_Store
+._*
+__pycache__/
+.venv/
+*.env
+.env*
+assets/avatars/fetched/
+.cache/

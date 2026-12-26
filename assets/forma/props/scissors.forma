@@ -1,0 +1,11 @@
+# giant red scissors, closed, lying in the forma x-z plane (front -y = three +z). Pivot screw at the origin.
+# blade_a (+ handle ring_a) sits at y<0, blade_b at y>0; rotate each about forma y (three z) to open/close. Blades point +x, ~6.5 long.
+blade_a = extrude2d([(0, -0.45), (6.6, -0.05), (6.6, 0.12), (0, 0.42), (-0.6, 0.3), (-0.6, -0.3)], -0.24, -0.02) | rot(90, 0, 0) | mat("blade", color=(0.86, 0.08, 0.1), metallic=0.6, roughness=0.3)
+edge_a = extrude2d([(0.4, -0.5), (6.5, -0.1), (6.5, -0.04), (0.4, -0.38)], -0.25, -0.01) | rot(90, 0, 0) | mat("steel", color=(0.85, 0.86, 0.9), metallic=0.9, roughness=0.2)
+arm_a = box(2.2, 0.22, 0.42, at=(-1.6, -0.13, -0.3)) | mat("blade", color=(0.86, 0.08, 0.1), metallic=0.6, roughness=0.3)
+ring_a = torus(0.85, 0.22) | rot(90, 0, 0) | move(-3.4, -0.13, -0.75) | mat("grip", color=(0.35, 0.03, 0.05), roughness=0.5)
+blade_b = extrude2d([(0, -0.42), (6.6, -0.12), (6.6, 0.05), (0, 0.45), (-0.6, 0.3), (-0.6, -0.3)], 0.02, 0.24) | rot(90, 0, 0) | mat("blade", color=(0.86, 0.08, 0.1), metallic=0.6, roughness=0.3)
+edge_b = extrude2d([(0.4, 0.38), (6.5, 0.04), (6.5, 0.1), (0.4, 0.5)], 0.01, 0.25) | rot(90, 0, 0) | mat("steel", color=(0.85, 0.86, 0.9), metallic=0.9, roughness=0.2)
+arm_b = box(2.2, 0.22, 0.42, at=(-1.6, 0.13, 0.3)) | mat("blade", color=(0.86, 0.08, 0.1), metallic=0.6, roughness=0.3)
+ring_b = torus(0.85, 0.22) | rot(90, 0, 0) | move(-3.4, 0.13, 0.75) | mat("grip", color=(0.35, 0.03, 0.05), roughness=0.5)
+screw = cyl(0.22, 0.7, segs=16, axis=y) | mat("steel", color=(0.85, 0.86, 0.9), metallic=0.9, roughness=0.2)

@@ -1,0 +1,2 @@
+noring = pipe(2.2, 1.8, 0.2, segs=40) | rot(90, 0, 0) | move(0, -0.6, 1.4) | mat("signred", color=(0.90, 0.10, 0.10))
+noslash = box(3.7, 0.2, 0.4) | rot(0, 45, 0) | move(0, -0.6, 1.4) | mat("signred", color=(0.90, 0.10, 0.10))

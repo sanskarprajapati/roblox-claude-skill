@@ -1,0 +1,1 @@
+spill = cyl(1, 0.03, segs=32, at=(0, 0, 0.015)) | scale(1.6, 1, 1) | mat("juice", color=(1.0, 0.58, 0.08), roughness=0.15)

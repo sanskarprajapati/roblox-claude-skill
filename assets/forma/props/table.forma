@@ -1,0 +1,4 @@
+tabletop = box(9, 4.5, 0.3, at=(0, 0, 2.5)) | bevel(top_rim, 0.08) | mat("tablewood", color=(0.6, 0.4, 0.24), roughness=0.6)
+tablecloth = box(9.2, 1.6, 0.04, at=(0, 0, 2.67)) | mat("cloth", color=(0.95, 0.35, 0.3), roughness=0.9)
+tablelegs = box(0.35, 0.35, 2.35, at=[(-4.1, -1.8, 1.18), (4.1, -1.8, 1.18), (-4.1, 1.8, 1.18), (4.1, 1.8, 1.18)]) | mat("tablewood", color=(0.6, 0.4, 0.24), roughness=0.6)
+plates = cyl(0.65, 0.06, segs=24, at=[(-3, -1.4, 2.7), (0, -1.4, 2.7), (3, -1.4, 2.7), (-3, 1.4, 2.7), (0, 1.4, 2.7), (3, 1.4, 2.7)]) | mat("plate", color=(0.98, 0.98, 0.98), roughness=0.3)

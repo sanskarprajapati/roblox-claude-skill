@@ -1,0 +1,1 @@
+pebble = sphere(0.3) | scale(1.3, 1.0, 0.75) | move(0, 0, 0.22) | mat("pebble", color=(0.5, 0.5, 0.52), roughness=0.9)

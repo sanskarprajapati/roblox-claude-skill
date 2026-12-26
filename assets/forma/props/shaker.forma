@@ -1,0 +1,2 @@
+shaker = revolve([(0, 0), (0.45, 0), (0.5, 0.2), (0.5, 1.2), (0.42, 1.45), (0.25, 1.6), (0, 1.62)], segs=24) | mat("shakerBody", color=(0.15, 0.15, 0.17), metallic=0.3, roughness=0.3)
+shakerlabel = pipe(0.52, 0.49, 0.5, segs=24, at=(0, 0, 0.7)) | mat("shakerLabel", color=(0.95, 0.95, 0.9))

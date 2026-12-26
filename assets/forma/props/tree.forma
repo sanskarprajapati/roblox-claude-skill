@@ -1,0 +1,2 @@
+treet = cyl(0.5, 5, segs=10, at=(0, 0, 2.5)) | mat("bark", color=(0.42, 0.28, 0.18))
+treel = sphere(3.4, at=(0, 0, 7)) | mat("leaf", color=(0.25, 0.62, 0.25), roughness=0.9)

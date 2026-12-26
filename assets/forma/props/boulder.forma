@@ -1,0 +1,7 @@
+# lumpy boulder ~10 across, resting on z=0. Scale up for "a rock bigger than a house".
+rock = sphere(5, at=(0, 0, 4.2)) | scale(1.15, 1, 0.85)
+  | add(sphere(3.4, at=(3.2, 1.5, 5.2)))
+  | add(sphere(3.0, at=(-3.4, -1.2, 3.4)))
+  | add(sphere(2.6, at=(0.8, -3.2, 5.6)))
+  | add(sphere(2.4, at=(-1.5, 3.0, 6.0)))
+  | mat("rock", color=(0.56, 0.54, 0.50), roughness=0.95)

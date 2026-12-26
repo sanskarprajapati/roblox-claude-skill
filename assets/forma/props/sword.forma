@@ -1,0 +1,4 @@
+# soldier blade, grip at origin, blade up +z (length ~3.3). Hold in hand: grip centre at z 0.
+blade = extrude2d([(-0.14, 0.45), (0.14, 0.45), (0.14, 3.2), (-0.14, 3.6)], -0.03, 0.03) | rot(90, 0, 0) | mat("blade", color=(0.86, 0.90, 0.95), metallic=0.85, roughness=0.18)
+guard = box(0.7, 0.22, 0.14, at=(0, 0, 0.4)) | mat("guard", color=(0.25, 0.25, 0.28), metallic=0.6, roughness=0.4)
+grip = cyl(0.1, 0.75, segs=12, at=(0, 0, 0)) | mat("grip", color=(0.30, 0.18, 0.10), roughness=0.8)

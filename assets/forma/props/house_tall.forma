@@ -1,0 +1,6 @@
+# tall narrow townhouse (3 floors), footprint 10 x 10, door faces -y, steep blue-slate roof, top ~27.
+twall = box(10, 10, 18, at=(0, 0, 9)) | mat("tplaster", color=(0.86, 0.80, 0.66), roughness=0.9)
+tbeams = box(10.2, 0.4, 0.6, at=[(0, -5.1, 6), (0, -5.1, 12)]) | add(box(0.6, 0.4, 18, at=[(-4.9, -5.1, 9), (4.9, -5.1, 9)])) | mat("timber", color=(0.36, 0.22, 0.13), roughness=0.85)
+troof = extrude2d([(-6, 0), (6, 0), (0, 9)], -5.6, 5.6) | rot(90, 0, 90) | move(0, 0, 18) | mat("slate", color=(0.30, 0.34, 0.44), roughness=0.75)
+tdoor = box(2.6, 0.5, 4.2, at=(0, -5.1, 2.1)) | mat("doorwood", color=(0.40, 0.25, 0.14), roughness=0.8)
+twin = box(2, 0.5, 2.6, at=[(-2.5, -5.1, 9), (2.5, -5.1, 9), (-2.5, -5.1, 15), (2.5, -5.1, 15)]) | mat("window", color=(0.95, 0.80, 0.45), roughness=0.4, emissive=(0.35, 0.25, 0.1))

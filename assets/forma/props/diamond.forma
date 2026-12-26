@@ -1,0 +1,1 @@
+diamond = revolve([(0, 0), (0.55, 0.65), (0.45, 0.82), (0, 0.85)], segs=8) | mat("diamond", color=(0.5, 0.85, 1.0), metallic=0.5, roughness=0.05, emissive=(0.2, 0.6, 1.0), emissive_strength=0.9)

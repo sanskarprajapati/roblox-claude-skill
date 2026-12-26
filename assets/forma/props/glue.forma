@@ -1,0 +1,2 @@
+gluetube = cyl(0.3, 1.4, segs=16, at=(0, 0, 0.7)) | mat("gluewhite", color=(0.97, 0.97, 0.95), roughness=0.4)
+gluecap = cone(0.3, 0.08, 0.6, segs=16, at=(0, 0, 1.7)) | mat("glueorange", color=(0.98, 0.50, 0.10), roughness=0.4)

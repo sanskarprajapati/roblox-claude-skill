@@ -1,0 +1,6 @@
+# open red umbrella; origin = the grip (hand), shaft up +z, canopy top ~5.2. ~3.4 radius.
+canopy = revolve([(0.05, 5.25), (1.2, 5.0), (2.3, 4.55), (3.3, 3.85), (3.4, 3.75), (0.05, 4.1)], segs=10) | mat("canopy", color=(0.78, 0.05, 0.08), roughness=0.55)
+shaft = cyl(0.06, 5.4, segs=10, at=(0, 0, 2.7)) | mat("shaft", color=(0.12, 0.1, 0.1), metallic=0.5, roughness=0.4)
+tip = cone(0.08, 0.01, 0.5, at=(0, 0, 5.5)) | mat("shaft", color=(0.12, 0.1, 0.1), metallic=0.5, roughness=0.4)
+grip = tube([(0, 0, 0.4), (0, 0, -0.2), (0.15, 0, -0.45), (0.4, 0, -0.45), (0.5, 0, -0.25)], r=0.1) | mat("grip", color=(0.25, 0.08, 0.05), roughness=0.6)
+ribs = tube([(0, 0, 4.1), (3.35, 0, 3.75)], r=0.035) | radial(10, r=0) | mat("shaft", color=(0.12, 0.1, 0.1), metallic=0.5, roughness=0.4)

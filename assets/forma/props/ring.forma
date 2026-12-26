@@ -1,0 +1,1 @@
+ring = torus(1.1, 0.45) | mat("ringpink", color=(0.98, 0.45, 0.65), roughness=0.4)
