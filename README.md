@@ -9,6 +9,16 @@ A skill and starter project that lets your coding agent make vertical "In this t
 3D characters: 1080x1920, 30 fps, a new shot about every 1.6 seconds, eased camera push-ins and one-word lime
 captions. It works with any coding agent that can read files and run commands.
 
+## What the videos look like
+
+| | | |
+|---|---|---|
+| ![A giant boy towers over the town while a see-through kid walks by](docs/examples/hook.gif) | ![A giant mayor puts his name on every sign](docs/examples/giant-mayor.gif) | ![Grandma grows huge and the kid celebrates](docs/examples/finale.gif) |
+
+Watch the full short (2:12, no sound): [docs/examples/say-my-name.mp4](docs/examples/say-my-name.mp4). It is one of our
+own videos, made with the same style and tools but with our full cast, not the starter characters. Model credits are in
+[docs/examples/CREDITS.md](docs/examples/CREDITS.md).
+
 ## Give this to your agent
 
 > Clone https://github.com/sanskarprajapati/roblox-claude-skill, read AGENTS.md and make a short about X.
