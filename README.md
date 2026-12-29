@@ -1,8 +1,7 @@
-# roblox-claude-skill
+queria uma cidade e na cidade todo mundo gosta da Helena menos eu uma menina cabelo Mel olhos Mel Claro e ela fala que prefere a Katherine todas as pessoas rejeitam ela por ela gostar da vilã mas teve um dia que ela disse uma frase que mudou a cidade- as pessoas me chamam de egoísta e manipuladora Mas é verdade que eu só aprendi a me defender quando você passa a vida sendo machucada e tendo que lutar por si mesma você entende que ninguém vai colocar você em primeiro lugar então eu faço isso eu me protejo antes de que alguém tenho chance de me destruir seja a melhor pessoa do mundo mas eu consegui sobreviver
+depois disso todo mundo daquela cidade começou me tratar bem mas ninguém conseguia me copiar e essa minha história a terceira duplicata só que a melhor de todas# roblox-claude-skill
 
-Unofficial project. Not affiliated with or endorsed by Roblox.
-
-Early version: the template type-checks, but the demo has not been rendered end to end yet. Please open an issue if
+Unofficial  issue if
 something breaks.
 
 A skill and starter project that lets your coding agent make vertical "In this town..." story shorts with blocky
