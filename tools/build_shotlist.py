@@ -2,9 +2,13 @@
 """words.json + a simple shot spec -> shots.json.
 
 The spec is a JSON list, one entry per shot, in order:
-  {"text": "the words this shot covers", "cam": "push", "size": 14, "flash": false, "see": "what we see"}
+  {"text": "the words this shot covers", "join": "whip", "cam": "glide", "size": 14, "flash": false, "see": "what we see"}
 "text" must repeat the script's words (punctuation and capitals do not matter). "words": 4 may be used instead.
-Checks: every word covered once, no gaps, each shot 0.6-3.5 s, average shot 1.3-1.8 s.
+"join" is how the shot begins: whip (camera swing), melt (both shots dissolve while moving) or cut.
+
+Two styles:
+  --style glide (default)  long gliding shots, 1.2-12 s, 2.2-7 s on average, joins without hard cuts
+  --style cuts             fast hard cuts, 0.6-3.5 s, 1.3-1.8 s on average
 
   python3 tools/build_shotlist.py template/episode/words.json template/episode/shots.spec.json -o template/episode/shots.json
 """
@@ -13,10 +17,14 @@ import re
 
 from common import FPS, ToolError, main_guard, read_json, write_json
 
-CAMS = ("push", "pull", "whip", "drift", "pan", "crane", "static")
+CAMS = ("glide", "push", "pull", "whip", "drift", "pan", "crane", "static")
 TAIL = 0.35
-AVG_RANGE = (1.3, 1.8)
-SHOT_RANGE = (0.6, 3.5)
+JOINS = ("cut", "melt", "whip")
+# lead: frames a shot starts before its first word, so things are seen before they are named
+STYLES = {
+    "glide": {"shot": (1.2, 12.0), "avg": (2.2, 7.0), "join": "melt", "cam": "glide", "lead": 6},
+    "cuts": {"shot": (0.6, 3.5), "avg": (1.3, 1.8), "join": "cut", "cam": "push", "lead": 0},
+}
 
 
 def norm(w):
@@ -68,27 +76,38 @@ def split(words, spec):
     return ranges
 
 
-def build(words, spec, allow_pace=False):
+def join_of(entry, n, style):
+    if n == 1:
+        return "cut"
+    join = entry.get("join", "cut" if entry.get("flash") else style["join"])
+    if join not in JOINS:
+        raise ToolError(f"shot {n}: unknown join {join!r}; use one of {', '.join(JOINS)}")
+    return join
+
+
+def build(words, spec, allow_pace=False, style="glide"):
+    style = STYLES[style]
+    shot_range, avg_range = style["shot"], style["avg"]
     check_words(words)
     ranges = split(words, spec)
-    starts = [0] + [round(words[i]["t0"] * FPS) for i, _ in ranges[1:]]
+    starts = [0] + [max(1, round(words[i]["t0"] * FPS) - style["lead"]) for i, _ in ranges[1:]]
     ends = starts[1:] + [round((words[-1]["t1"] + TAIL) * FPS)]
     rows = []
     for n, (entry, (i, j), f0, f1) in enumerate(zip(spec, ranges, starts, ends), 1):
-        cam = entry.get("cam", "push")
+        cam = entry.get("cam", style["cam"])
         if cam not in CAMS:
             raise ToolError(f"shot {n}: unknown cam {cam!r}; use one of {', '.join(CAMS)}")
         dur = (f1 - f0) / FPS
-        if not allow_pace and not SHOT_RANGE[0] <= dur <= SHOT_RANGE[1]:
-            raise ToolError(f"shot {n} lasts {dur:.2f} s; keep shots between {SHOT_RANGE[0]} and {SHOT_RANGE[1]} s")
+        if not allow_pace and not shot_range[0] <= dur <= shot_range[1]:
+            raise ToolError(f"shot {n} lasts {dur:.2f} s; keep shots between {shot_range[0]} and {shot_range[1]} s")
         rows.append({
             "n": n, "f0": f0, "f1": f1, "t0": round(f0 / FPS, 3), "t1": round(f1 / FPS, 3), "words": [i, j],
             "text": " ".join(w["w"] for w in words[i:j]), "see": entry.get("see", ""), "cam": cam,
-            "size": entry.get("size", 14), "flash": bool(entry.get("flash", False)),
+            "size": entry.get("size", 14), "flash": bool(entry.get("flash", False)), "join": join_of(entry, n, style),
         })
     avg = rows[-1]["t1"] / len(rows)
-    if not allow_pace and not AVG_RANGE[0] <= avg <= AVG_RANGE[1]:
-        raise ToolError(f"average shot is {avg:.2f} s; aim for {AVG_RANGE[0]}-{AVG_RANGE[1]} s (split or merge shots, or use --allow-pace)")
+    if not allow_pace and not avg_range[0] <= avg <= avg_range[1]:
+        raise ToolError(f"average shot is {avg:.2f} s; aim for {avg_range[0]}-{avg_range[1]} s (split or merge shots, or use --allow-pace)")
     return rows
 
 
@@ -98,8 +117,12 @@ def main():
     ap.add_argument("spec")
     ap.add_argument("-o", "--out", default="shots.json")
     ap.add_argument("--allow-pace", action="store_true", help="skip the shot length checks")
+    ap.add_argument("--style", choices=sorted(STYLES), default="glide")
     a = ap.parse_args()
-    rows = build(read_json(a.words), read_json(a.spec), a.allow_pace)
+    try:
+        rows = build(read_json(a.words), read_json(a.spec), a.allow_pace, a.style)
+    except ToolError as e:
+        raise ToolError(f"{e}\n{a.out} was NOT updated") from e
     write_json(a.out, rows)
     print(f"{len(rows)} shots, {rows[-1]['t1']:.1f} s, average {rows[-1]['t1'] / len(rows):.2f} s -> {a.out}")
 

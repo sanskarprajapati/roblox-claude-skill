@@ -27,7 +27,7 @@ export const sign = (text: string, w: number, h: number, o: SignStyle = {}) => {
   back.position.z = -0.12; back.castShadow = true; grp.add(back);
   if (o.post) {
     const pm = new THREE.MeshStandardMaterial({ color: 0x6e4424, roughness: 0.9 });
-    for (const sx of [-w * 0.35, w * 0.35]) { const p = new THREE.Mesh(new THREE.BoxGeometry(0.5, h * 1.6, 0.5), pm); p.position.set(sx, -h * 0.8, -0.1); p.castShadow = true; grp.add(p); }
+    for (const sx of [-w * 0.35, w * 0.35]) { const p = new THREE.Mesh(new THREE.BoxGeometry(0.5, 40, 0.5), pm); p.position.set(sx, h * 0.3 - 20, -0.45); p.castShadow = true; grp.add(p); }
   }
   return grp;
 };

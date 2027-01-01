@@ -2,11 +2,12 @@
 import * as THREE from "three";
 import { gradient } from "../lib/build";
 
-export type Light = "day" | "morning" | "evening" | "night";
+export type Light = "day" | "morning" | "evening" | "night" | "indoor";
 type Preset = { sun: number; sunI: number; sky: number; ground: number; fillI: number; fog: number; stops: [number, string][] };
 const PRESETS: Record<Light, Preset> = {
-  day: { sun: 0xffdcaa, sunI: 3.3, sky: 0xcfe6ff, ground: 0xb89a62, fillI: 1.15, fog: 0xd9ecf2, stops: [[0, "#1f7fe6"], [0.55, "#6cbcf7"], [0.85, "#bfe4fb"], [1, "#f3eccf"]] },
+  day: { sun: 0xffdcaa, sunI: 3.3, sky: 0xcfe6ff, ground: 0xb89a62, fillI: 1.15, fog: 0xd9ecf2, stops: [[0, "#1a78ea"], [0.5, "#3f9df5"], [0.85, "#8fcdfb"], [1, "#d8eefb"]] },
   morning: { sun: 0xffc890, sunI: 2.4, sky: 0xffe2c8, ground: 0x7a6050, fillI: 1.2, fog: 0xffd8b0, stops: [[0, "#5b8fe0"], [0.55, "#f7b98a"], [1, "#ffe3b0"]] },
+  indoor: { sun: 0xfff0d8, sunI: 1.5, sky: 0xfff4e4, ground: 0xc9a88a, fillI: 2.1, fog: 0xfff1dc, stops: [[0, "#fff4e4"], [1, "#fff4e4"]] },
   evening: { sun: 0xffa070, sunI: 1.7, sky: 0xb9a0e0, ground: 0x4a3a50, fillI: 1.0, fog: 0x8a6a98, stops: [[0, "#22285e"], [0.55, "#6b4a86"], [1, "#e58f6a"]] },
   night: { sun: 0x9fb4ff, sunI: 0.6, sky: 0x5a72c8, ground: 0x1e2650, fillI: 0.6, fog: 0x34519e, stops: [[0, "#0b1d5a"], [0.6, "#1d3a8a"], [1, "#35589e"]] },
 };

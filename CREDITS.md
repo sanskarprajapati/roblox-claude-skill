@@ -151,6 +151,14 @@ Kenney Castle Kit and Kenney Retro Medieval Kit: CC0 1.0, from [kenney.nl](https
 About 112 Poly Pizza models are CC0 1.0 (authors include Quaternius, Kenney, Kay Lousberg, CreativeTrio and others).
 Their titles, authors and links are in `assets/glb/polypizza/sources.json` and `assets/catalog.json`.
 
+Places and real props: [Poly Haven](https://polyhaven.com), CC0 1.0. Places in `assets/places/`: `pretville_street`,
+`suburban_garden`, `small_empty_house`, `newman_cafeteria`, `relax_inn_seaview_suite` (https://polyhaven.com/a/<name>),
+packed by `tools/fetch_places.py`. Props in `assets/real/`, same address.
+
+Recorded motion, `assets/motion/motion.json`: The data used in this project was obtained from mocap.cs.cmu.edu. The
+database was created with funding from NSF EIA-0196217. Made from the BVH version by Bruce Hahne (cgspeed.com), turned
+into six body parts by `tools/motion_from_bvh.py`. The motion data may be used in products, but not resold on its own.
+
 ## 3. Sound effects
 
 `assets/sfx/`: Kenney "Impact Sounds", "RPG Audio" and "Interface Sounds", CC0 1.0, from [kenney.nl](https://kenney.nl). See `assets/sfx/LICENSES.md`.
@@ -176,5 +184,4 @@ Their titles, authors and links are in `assets/glb/polypizza/sources.json` and `
 
 - Props and sets in `assets/glb/props/` and `assets/glb/sets/`, and their `.forma` sources in `assets/forma/`: made by the repo author with the forma modelling tool. MIT (this repo).
 - Face decals in `assets/faces/` (`mb_*`, `wc_*`, `hy_*`, `giant_*`, `armor_face`, `stare_eye`): drawn in code with Pillow. MIT (this repo).
-
-Other face decals were left out because their origin could not be shown to be code-drawn.
+- The 24 everyday faces (`happy`, `shock`, `smug` and so on): drawn in code by `characters/build_faces.py`. MIT (this repo).

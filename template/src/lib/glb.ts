@@ -2,16 +2,16 @@
 // (scripts/setup.mjs links public/lib -> ../../assets). Models are cached, so ask for the same one as often as you like.
 import * as THREE from "three";
 import { GLTFLoader } from "three/examples/jsm/loaders/GLTFLoader.js";
-import { staticFile } from "remotion";
+import { staticFile } from "./asset";
 
 export let LIB_ROOT = "lib";
 export const setLibRoot = (p: string) => { LIB_ROOT = p; };
 const gl = new GLTFLoader();
 const cache = new Map<string, Promise<THREE.Group>>();
 
-/** "props/sword" -> assets/glb/props/sword.glb ; "kenney-castle/tower-square" -> a Kenney kit piece */
+/** "real/dining_table" -> assets/real/dining_table (tools/fetch_models.py), "props/sword" -> assets/glb/props/sword.glb ; "kenney-castle/tower-square" -> a Kenney kit piece */
 export const loadGlb = (rel: string) => {
-  if (!cache.has(rel)) cache.set(rel, gl.loadAsync(staticFile(`${LIB_ROOT}/glb/${rel}.glb`)).then((g) => { prep(g.scene); g.scene.name = rel; return g.scene; }));
+  if (!cache.has(rel)) cache.set(rel, gl.loadAsync(staticFile(rel.startsWith("real/") ? `${LIB_ROOT}/${rel}/${rel.slice(5)}.gltf` : `${LIB_ROOT}/glb/${rel}.glb`)).then((g) => { prep(g.scene); g.scene.name = rel; return g.scene; }));
   return cache.get(rel)!;
 };
 export const loadGlbs = async (rels: string[]) => {

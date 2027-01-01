@@ -48,3 +48,15 @@ export const cookie = (c: C, key: string, p: V3, size: number) => {
   const g = c.world.make("cookie:" + key, cookieMesh);
   g.position.set(...p); g.rotation.set(Math.PI / 2 - 0.25, 0, 0.2); g.scale.setScalar(size); return g;
 };
+/** metres to units: real props come in real sizes */
+export const METRE = 1 / 0.35;
+export const real = (c: C, name: string, p: V3, yaw = 0, s = 1, key = name) => model(c, "real/" + name, p, yaw, METRE * s, key);
+
+/** a library model placed in the shot, at its own scale times s */
+export const model = (c: C, name: string, p: V3, yaw = 0, s = 1, key = name) => {
+  const g = c.world.make("model:" + key, () => {
+    const src = c.world.kit.m[name]; if (!src) throw new Error(`Model ${name} is not in MODELS (src/world/kit.ts)`);
+    return src.clone(true);
+  });
+  g.position.set(...p); g.rotation.set(0, yaw, 0); g.scale.setScalar(s); return g;
+};

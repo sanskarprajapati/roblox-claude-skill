@@ -19,6 +19,9 @@ export class Ctx<L extends string = string> {
   constructor(public w: Stage, public lt: number, public dur: number, public t: number, public ox = 0) { this.lightAt.set(ox, 0, 0); }
   /** 0..1 progress through the shot */
   get k() { return Math.min(1, this.lt / this.dur); }
+  /** camera progress: covers the joins too, and keeps flowing through them */
+  camK: number | undefined; flow = false;
+  camU(curve = ease) { const k = this.camK ?? this.k; return this.flow ? curve(k) * 0.35 + k * 0.65 : curve(k); }
   v(x: number, y: number, z: number) { return new THREE.Vector3(this.ox + x, y, z); }
   put(who: string, x: number, z: number, yaw: number, y = 0) {
     const a = this.w.cast[who];
@@ -47,14 +50,14 @@ export class Ctx<L extends string = string> {
   yawTo(x: number, z: number, tx: number, tz: number) { return Math.atan2(tx - x, tz - z); }
   /** camera move: eye e0->e1, target l0->l1 over the shot with `curve` easing */
   cam(e0: V3, e1: V3, l0: V3, l1: V3 = l0, fov = 40, curve = ease) {
-    const u = curve(this.k);
+    const u = this.camU(curve);
     this.eye.set(...e0).lerp(new THREE.Vector3(...e1), u).add(new THREE.Vector3(this.ox, 0, 0));
     this.look.set(...l0).lerp(new THREE.Vector3(...l1), u).add(new THREE.Vector3(this.ox, 0, 0));
     this.fov = fov;
   }
   /** orbit around centre: angle a0->a1 (radians, 0 = +z), radius r0->r1, eye height h0->h1 */
   orbit(c: V3, a0: number, a1: number, r0: number, r1: number, h0: number, h1: number, fov = 40, lookY = c[1]) {
-    const u = ease(this.k), a = a0 + (a1 - a0) * u, r = r0 + (r1 - r0) * u, h = h0 + (h1 - h0) * u;
+    const u = this.camU(), a = a0 + (a1 - a0) * u, r = r0 + (r1 - r0) * u, h = h0 + (h1 - h0) * u;
     this.eye.set(this.ox + c[0] + Math.sin(a) * r, h, c[2] + Math.cos(a) * r); this.look.set(this.ox + c[0], lookY, c[2]); this.fov = fov;
   }
   light(kind: L, x = 0, z = 0, y = 0) { this.lightKind = kind; this.lightAt.set(this.ox + x, y, z); }

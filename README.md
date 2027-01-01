@@ -2,12 +2,10 @@
 
 Unofficial project. Not affiliated with or endorsed by Roblox.
 
-Early version: the template type-checks, but the demo has not been rendered end to end yet. Please open an issue if
-something breaks.
+Early version, tested on a Mac. Please open an issue if something breaks.
 
 A skill and starter project that lets your coding agent make vertical "In this town..." story shorts with blocky
-3D characters: 1080x1920, 30 fps, a new shot about every 1.6 seconds, eased camera push-ins and one-word lime
-captions. It works with any coding agent that can read files and run commands.
+3D characters: 1080x1920, 30 fps, real photographed places, recorded human motion, a gliding camera, motion blur and one-word lime captions. It works with any coding agent that can read files and run commands.
 
 ## What the videos look like
 
@@ -27,7 +25,7 @@ To install it as a skill (macOS or Linux), run `./install.sh` in your clone.
 
 ## Try it by hand
 
-You need Node 22.6+, Python 3 and ffmpeg.
+You need Node 22.6+, Google Chrome, Python 3 and ffmpeg.
 
 ```bash
 git clone https://github.com/sanskarprajapati/roblox-claude-skill
@@ -37,23 +35,25 @@ npm run setup
 npm run sheet      # one still per shot, in out/sheet.jpg
 npm run render     # out/episode.mp4 (silent until you add a voice)
 npm run check
+npm run studio     # preview player
 ```
 
 ## What is inside
 
 | folder | what it holds |
 |---|---|
-| `template/` | Remotion + three.js starter with a short demo story |
-| `tools/` | word timings, shot list, sound mix, video check, credits |
+| `template/` | three.js film stage with a short demo story |
+| `docs/filming.md` | how the camera, timing and light work |
+| `tools/` | real places and props from Poly Haven, motion clips, word timings, shot list, sound mix, video check, credits |
 | `characters/` | build the starter cast, fetch ours, export to GLB |
-| `assets/` | characters, props, sets, faces, textures, fonts, sound effects, music (see `assets/CATALOG.md`) |
+| `assets/` | characters, real places, recorded motion, props, sets, faces, textures, fonts, sound effects, music (see `assets/CATALOG.md`) |
 
 ## Your voice, your 3D tool
 
 Use any voice you like, including your own. The project only needs a voice WAV file and the time of each word.
 
-For our videos we used [forma](https://github.com/wrong-nebula/forma) to model our own props and three.js inside
-Remotion to render. That is only a suggestion. The GLB assets open in Blender, Unity, Godot and most other 3D
+For our videos we used [forma](https://github.com/wrong-nebula/forma) to model our own props and three.js
+to film them. That is only a suggestion. The GLB assets open in Blender, Unity, Godot and most other 3D
 tools. The forma sources are in `assets/forma/`.
 
 ## Characters
@@ -61,8 +61,8 @@ tools. The forma sources are in `assets/forma/`.
 An original starter cast is included: Leo, Mia, Dad, Mom, Grandma, Teacher, Mayor and Baker. They are defined in
 `characters/starter_cast.json`, so you can change them or add your own.
 
-The 33 base characters from our videos contain Roblox catalogue items, so they are not in this repository. This
-script downloads them to your machine, under their owners' terms (read those before you publish):
+To get the look of our videos, download the real cast as well. Those 33 characters contain Roblox catalogue items,
+so they are not in this repository. This script downloads them to your machine, under their owners' terms (read those before you publish):
 
 ```bash
 bash characters/fetch_cast.sh --accept-terms
@@ -78,5 +78,4 @@ python3 characters/avatar_to_glb.py --all assets/avatars/starter   # GLB export
 - Code: MIT, see [LICENSE](LICENSE) and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 - Assets: each has its own licence, listed in [CREDITS.md](CREDITS.md). CC-BY models must be credited in the
   description of any video that shows them (`python3 tools/credits.py <name> ...` prints the lines).
-- Remotion has its own licence: free for individuals and small companies. Check https://remotion.dev/license.
 - Roblox is a trademark of Roblox Corporation. This project is not affiliated with or endorsed by them.

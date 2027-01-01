@@ -1,13 +1,14 @@
 // R6-style blocky avatar loader. An avatar is a folder with avatar.json + body.png + accessory textures.
-// Looked up by name in assets/avatars/starter first, then assets/avatars/fetched (filled by characters/fetch_cast.sh).
+// Looked up by name in assets/avatars/fetched first (the full cast, filled by characters/fetch_cast.sh), then in
+// assets/avatars/starter (the plain cast in this repo).
 import * as THREE from "three";
-import { staticFile } from "remotion";
+import { staticFile } from "./asset";
 
 type Part = { center: number[]; pivot: number[]; parent: string | null; texture: string; verts: number[][]; normals: number[][]; uvs: number[][]; faces: number[][]; color?: number[] };
 type Acc = { id: number; name: string; part: string; texture: string | null; tint: number[]; verts: number[][]; normals: number[][]; uvs: number[][]; faces: number[][] };
 export type AvatarData = { name: string; height: number; parts: Record<string, Part>; accessories: Acc[]; tex: Record<string, THREE.Texture> };
 
-export const AVATAR_ROOTS = ["lib/avatars/starter", "lib/avatars/fetched"];
+export const AVATAR_ROOTS = ["lib/avatars/fetched", "lib/avatars/starter"];
 const texLoader = new THREE.TextureLoader();
 const loadTex = async (p: string) => {
   const t = await texLoader.loadAsync(staticFile(p));
@@ -15,16 +16,16 @@ const loadTex = async (p: string) => {
   return t;
 };
 
-/** the folder that holds the avatar plus its parsed avatar.json */
-const findAvatar = async (name: string) => {
-  for (const root of AVATAR_ROOTS) {
+/** the folder that holds the avatar plus its parsed avatar.json; "kai|leo" takes the first one that is there */
+const findAvatar = async (choices: string) => {
+  for (const name of choices.split("|")) for (const root of AVATAR_ROOTS) {
     const res = await fetch(staticFile(`${root}/${name}/avatar.json`)).catch(() => null);
     if (!res?.ok) continue;
     const text = await res.text();
     try { return { dir: `${root}/${name}`, data: JSON.parse(text) }; }
     catch { throw new Error(`Avatar "${name}": ${root}/${name}/avatar.json is not valid JSON`); }
   }
-  throw new Error(`Avatar "${name}" not found in assets/avatars/starter or assets/avatars/fetched. ` +
+  throw new Error(`Avatar "${choices}" not found in assets/avatars/starter or assets/avatars/fetched. ` +
     `Run "bash characters/fetch_cast.sh --accept-terms" to fetch more avatars, or use a starter name. Also check that "npm run setup" linked public/lib.`);
 };
 
@@ -76,6 +77,7 @@ export class Avatar {
         meshes[p.parent].parent!.add(j);
         m.position.set(p.center[0] - p.pivot[0], p.center[1] - p.pivot[1], p.center[2] - p.pivot[2]);
       }
+      if (pn.endsWith("Leg")) { m.scale.y = 1.09; m.position.y += 0.09; }   // reaches a little into the chest, so a bend shows no gap
       j.add(m); meshes[pn] = m; this.joints[pn as Joint] = j;
       if (isHead) {
         this.faceMat = new THREE.MeshBasicMaterial({ map: faces.neutral, transparent: true, depthWrite: false, polygonOffset: true, polygonOffsetFactor: -2 });

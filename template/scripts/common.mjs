@@ -1,6 +1,6 @@
-// Shared by the scripts: paths, the shot list, running a command, one bundle + one browser for stills and renders.
+// Shared by the scripts: paths, the shot list, running a command, reading options.
 import { spawnSync } from "node:child_process";
-import { readFileSync, existsSync } from "node:fs";
+import { readFileSync } from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -15,14 +15,15 @@ export const run = (cmd, args) => {
   return r.status ?? 1;
 };
 
-/** bundle the project and open one browser; call close() when done */
-export const openProject = async (inputProps = {}) => {
-  if (!existsSync(path.join(ROOT, "public", "lib"))) throw new Error('public/lib is missing. Run "npm run setup" first.');
-  const { bundle } = await import("@remotion/bundler");
-  const { openBrowser, selectComposition } = await import("@remotion/renderer");
-  const serveUrl = await bundle({ entryPoint: path.join(ROOT, "src", "index.ts"), publicDir: path.join(ROOT, "public") });
-  const chromiumOptions = { gl: "angle" };
-  const browser = await openBrowser("chrome", { chromiumOptions });
-  const composition = await selectComposition({ serveUrl, id: "Episode", inputProps, puppeteerInstance: browser });
-  return { serveUrl, browser, composition, chromiumOptions, inputProps, close: () => browser.close({ silent: true }) };
+/** reads --name number options; what is left over comes back in `rest` */
+export const options = (defaults, args = process.argv.slice(2)) => {
+  const out = { ...defaults, rest: [] };
+  for (let i = 0; i < args.length; i++) {
+    const name = args[i].startsWith("--") ? args[i].slice(2) : null;
+    if (!name) { out.rest.push(args[i]); continue; }
+    if (!(name in defaults)) throw new Error(`Unknown option --${name}. Options: ${Object.keys(defaults).map((k) => "--" + k).join(", ")}`);
+    out[name] = Number(args[++i]);
+    if (!(out[name] > 0)) throw new Error(`--${name} needs a number above 0`);
+  }
+  return out;
 };

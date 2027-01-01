@@ -1,6 +1,6 @@
 ---
 name: roblox-claude-skill
-description: Make a vertical "In this town..." story short with blocky 3D characters (1080x1920, fast cuts, one-word captions). Use when the user asks for a town story short, a blocky or Roblox-style 3D short, or a video in that format.
+description: Make a vertical "In this town..." story short with blocky 3D characters (1080x1920, gliding camera, real light and motion blur, one-word captions). Use when the user asks for a town story short, a blocky or Roblox-style 3D short, or a video in that format.
 ---
 
 # roblox-claude-skill

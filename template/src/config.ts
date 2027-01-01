@@ -1,5 +1,5 @@
 // Settings you are likely to change for your own short.
-export const FPS = 30;
+export { FPS } from "./lib/fps";
 export const WIDTH = 1080;
 export const HEIGHT = 1920;
 
@@ -9,10 +9,11 @@ export const CAPTION_Y = 0.67;
 /** words that keep their capital letter in captions (character names) */
 export const CAPTION_NAMES = ["Leo", "Mia"];
 
-/** cast alias (used in shots) -> avatar folder name in assets/avatars */
+/** cast alias (used in shots) -> avatar folder in assets/avatars. "kai|leo" = the full cast's kai, or the plain
+ *  starter leo when the full cast was not downloaded (characters/fetch_cast.sh) */
 export const CAST_AVATARS: Record<string, string> = {
-  leo: "leo", mia: "mia", grandma: "grandma", mayor: "mayor", dad: "dad", mom: "mom", teacher: "teacher", baker: "baker",
+  leo: "kai|leo", mia: "mia", grandma: "grandma", mayor: "mayor", dad: "dad", mom: "mom", teacher: "teacher", baker: "pizza_guy|baker",
 };
 /** background people: x0, x1, ... cycle through these avatars */
-export const CROWD_AVATARS = ["dad", "mom", "teacher", "baker", "leo", "mia"];
-export const CROWD_SIZE = 18;
+export const CROWD_AVATARS = ["red|dad", "nora|mom", "ben|teacher", "ivy|mia", "milo|leo", "zoe|mom", "jax|dad", "tess|mia", "remy|baker", "skye|mom"];
+export const CROWD_SIZE = 20;

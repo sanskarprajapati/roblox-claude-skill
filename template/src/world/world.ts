@@ -3,6 +3,9 @@
 import * as THREE from "three";
 import type { Kit } from "./kit";
 import { Town } from "./town";
+import { Rooms, type RoomName } from "./rooms";
+import { Places, type Place } from "./places";
+import { PLACES } from "../places";
 import { Sky, type Light } from "./sky";
 import { Air, type AirKind } from "./air";
 import { ContactShadows } from "./shadows";
@@ -29,14 +32,16 @@ export class World implements Stage {
   fx = new Fx();
   air = new Air();
   sky = new Sky();
-  town: Town;
+  town: Town; rooms: Rooms; places = new Places();
+  /** the place the current shot asked for, and where it is photographed from */
+  wanted: { place: Place; x: number; z: number } | null = null;
   private shadows = new ContactShadows();
   private props: Record<string, THREE.Group> = {};
   private made: Record<string, THREE.Group> = {};
 
   constructor(public kit: Kit) {
-    this.town = new Town(kit);
-    this.root.add(this.town.root, this.sky.hemi, this.sky.sun, this.sky.sun.target, this.fx.root, this.air.root, this.shadows.root);
+    this.town = new Town(kit); this.rooms = new Rooms(kit);
+    this.root.add(this.town.root, this.rooms.root, this.places.root, this.sky.hemi, this.sky.sun, this.sky.sun.target, this.fx.root, this.air.root, this.shadows.root);
     for (const [alias, name] of Object.entries(CAST_AVATARS)) this.addActor(alias, name);
     for (let i = 0; i < CROWD_SIZE; i++) this.addActor("x" + i, CROWD_AVATARS[i % CROWD_AVATARS.length]);
   }
@@ -63,7 +68,15 @@ export class World implements Stage {
     if (!g) { g = new THREE.Group(); g.add(factory()); this.made[key] = g; this.root.add(g); g.traverse(saveT); }
     g.visible = true; return g;
   }
+  /** show an indoor set instead of the town */
+  room(name: RoomName | null) { this.rooms.show(name); this.town.root.visible = !name; }
+  /** film in a real place instead of the built town */
+  place(name: string, x = 0, z = 14, change: Partial<Place> = {}) {
+    const p = PLACES[name]; if (!p) throw new Error(`Unknown place "${name}". Add it to src/places.ts. There are: ${Object.keys(PLACES).join(", ")}`);
+    this.wanted = { place: { ...p, ...change }, x, z }; this.rooms.show(null); this.town.root.visible = false;
+  }
   reset() {
+    this.room(null); this.wanted = null;
     for (const [alias, a] of Object.entries(this.cast)) {
       a.root.scale.setScalar(this.baseHeight(a.root.userData.avatar ?? alias)); a.rest(); a.root.visible = false; a.face("happy"); a.root.rotation.set(0, 0, 0);
       a.restoreSkin();
@@ -74,8 +87,11 @@ export class World implements Stage {
     this.fx.reset(); this.air.reset();
   }
   finish(c: Look, scene: THREE.Scene) {
+    this.town.tintClouds(c.lightKind ?? "day");
     this.shadows.update(Object.values(this.cast));
     this.air.fill(c.e0, c.l0, c.t, c.airKinds, c.airK);
     this.sky.apply(c.lightKind ?? "day", c.lightAt, scene, c.span, c.fogFar);
+    const w = this.wanted; this.places.show(w?.place ?? null, w?.x, w?.z); this.shadows.root.visible = !w;
+    if (w) { this.sky.hemi.intensity = 0; scene.background = null; (scene.fog as THREE.Fog).near = 5000; (scene.fog as THREE.Fog).far = 9000; this.places.light(scene, this.sky.sun, c.lightAt, c.span); }
   }
 }

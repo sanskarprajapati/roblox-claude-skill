@@ -1,7 +1,7 @@
 // The air is always full: floating motes in every shot. Warm, never snow-like: golden dust motes, 4-point star
 // sparkles, thin golden glints (light streaks), leaf bits, night fireflies, confetti.
 // Motes are camera-facing billboards with soft canvas sprites, additive blended, living in a box in front of the
-// shot's starting camera, so a push-in moves through them (real parallax).
+// shot's starting camera, so a push-in shows real parallax. They stay out of the lens: close ones would only be blur.
 import * as THREE from "three";
 
 const rnd = (i: number) => { const x = Math.sin(i * 127.1 + 311.7) * 43758.5453; return x - Math.floor(x); };
@@ -67,7 +67,7 @@ export class Air {
     const up = new THREE.Vector3().crossVectors(right, fwd).normalize();
     // camera-facing orientation for billboards
     const face = new THREE.Quaternion().setFromRotationMatrix(new THREE.Matrix4().makeBasis(right, up, fwd.clone().negate()));
-    const near = Math.min(dist * 0.12, 6), far = Math.min(dist * 0.95, 90);
+    const near = Math.min(dist * 0.5, 40), far = Math.min(dist * 0.95, 90);
     all.forEach((kind, ki) => {
       const im = this.sets[kind];
       const share = { sparkle: 0.35, glint: 0.14, dust: 0.8, leaf: 0.45, firefly: 0.6, confetti: 0.7 }[kind];

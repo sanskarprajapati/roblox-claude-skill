@@ -23,5 +23,4 @@ export const gradient = (stops: [number, string][]) => {
 /** remember a prop's rest transform, and put it back (every frame starts from the same state) */
 export const saveT = (o: THREE.Object3D) => { o.userData.o = [o.position.clone(), o.rotation.clone(), o.scale.clone(), o.visible]; };
 export const loadT = (o: THREE.Object3D) => { const s = o.userData.o; if (s) { o.position.copy(s[0]); o.rotation.copy(s[1]); o.scale.copy(s[2]); o.visible = s[3]; } };
-/** deterministic 0..1 noise (never use Math.random in a render) */
-export const rnd = (i: number) => { const x = Math.sin(i * 12.9898 + 4.1) * 43758.5453; return x - Math.floor(x); };
+export { rnd } from "./rand";
